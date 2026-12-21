@@ -1,0 +1,11 @@
+# Working on Clearline
+
+| If the request is about… | Start here |
+| --- | --- |
+| Complaint grain, a response indicator, a dashboard extract, or keyword coverage | [Complaint pipeline](pipeline/CONTEXT.md) |
+| Browser filters, historical comparisons, navigation, or a translated chart | [Operational dashboard](src/CONTEXT.md) |
+| Local narrative inference, uncertainty, review, undo, or export | [Semantic laboratory](src/semantic/CONTEXT.md) |
+| How these fit together | [System map](CONTEXT.md) |
+| Running the demo | [README](README.md) · [Português](README.pt-BR.md) |
+
+Commands run from the repository root. Choose the contract first. Keep complaint volume distinct from customer incidence and operational indicators distinct from a quality ranking.
