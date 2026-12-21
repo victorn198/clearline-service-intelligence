@@ -70,7 +70,7 @@ test('each page executes its own metric and trend contract', async ({ page }) =>
 
 test('does not show static evidence when the complaint mart cannot load', async ({ page }) => {
   test.setTimeout(120000)
-  await page.route('**/data/mart_complaints.parquet', route => route.abort())
+  await page.route('**/data/complaints-browser.bin', route => route.abort())
   await page.goto('/')
   await expect(page.locator('.query-error')).toBeVisible({ timeout: 90000 })
   await expect(page.locator('.metric-card')).toHaveCount(0)

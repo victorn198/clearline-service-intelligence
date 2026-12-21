@@ -1,61 +1,35 @@
-# Clearline Service Intelligence
+# Clearline | Inteligência de atendimento
 
-**[Abrir demo ao vivo](https://clearline-service-intelligence.pages.dev/)** · [Read in English](README.md)
+**Qual fila de reclamações merece revisão primeiro?** Os relatórios de crédito concentram **64.786** reclamações nesta amostra do CFPB, mas cobrança de dívidas reúne mais respostas marcadas como fora do prazo: **114 contra 73**. Se o objetivo é revisar o maior número de atrasos, comece por cobrança. Isso prioriza uma fila, não classifica a qualidade das empresas.
 
-## Documentação
+**[Abrir o painel operacional](https://clearline-service-intelligence.pages.dev/)** · [Reproduzir a decisão em um minuto](docs/DEMO_GUIDE.md#revisão-em-um-minuto) · [English](README.md)
 
-- [Guia completo do dashboard](docs/DASHBOARD_GUIDE.pt-BR.md)
-- [Catálogo de métricas](docs/METRIC_CATALOG.md)
-- [Roteiro de demonstração](docs/DEMO_GUIDE.md)
-- [Leitura analítica em português](docs/ANALYSIS_READOUT.pt-BR.md)
-- [Auditoria dos dados](docs/DATA_AUDIT.md)
-- [Revisão de qualidade](docs/DASHBOARD_QUALITY_REVIEW.md)
+![Captura histórica do Comando de Atendimento com indicadores de entrada e resposta](docs/images/pt/overview.png)
 
-![Comando de atendimento do Clearline](docs/images/pt/overview.png)
+## O que conferir
 
-Case de operações de atendimento financeiro que transforma dados oficiais do CFPB em detecção de problemas, acompanhamento de resposta e triagem textual explicável.
+| Evidência | O que ela mostra |
+|---|---|
+| [Leitura operacional](docs/ANALYSIS_READOUT.pt-BR.md) | São **74.076** reclamações recebidas de **1 a 7 de janeiro de 2025**. Das 320 respostas marcadas como fora do prazo, 114 são de cobrança: 35,6% das exceções. O indicador descreve o processo de resposta do CFPB, não o tempo até resolver o problema. |
+| [SQL da comparação](docs/DEMO_GUIDE.md#check-the-math) | Recalcule numerador e denominador no Parquet incluído no repositório. Volume não é taxa por consumidor: a fonte não informa quantos clientes ou transações havia. |
+| [Auditoria dos dados](docs/DATA_AUDIT.md) | O resumo separado por empresa e produto exige pelo menos 25 registros por grupo. São 69.351 reclamações em 103 grupos, não as 74.076 da base. Compare recortes equivalentes. |
+| [Laboratório semântico](docs/SEMANTIC_LAB.md) | Nesta versão do repositório, o laboratório é opcional e usa exemplos sintéticos para mostrar quando um classificador local atribui ou recusa um rótulo. Não avalia consumidores, comprova fatos nem altera as contagens operacionais. |
 
-## Problema de negócio
+O link público abre o painel operacional publicado; a captura é histórica. Se os filtros ainda estiverem carregando, a [consulta SQL de quatro linhas de resultado](docs/DEMO_GUIDE.md#check-the-math) reproduz a comparação sem navegador. Para avaliar esta revisão, incluindo o laboratório, rode o projeto localmente. Alterar o Git não publica uma nova versão na Cloudflare.
 
-Rankear empresas por volume bruto de reclamações cria uma falsa nota de qualidade. O Clearline permite investigação por empresa, mas compara apenas métricas operacionais defensáveis dentro de produto, período e amostra mínima.
+## Rodar o painel
 
-## Dados e arquitetura
+Na raiz do repositório, com Node.js 22.12+ e npm:
 
-- Fonte: [Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/) do CFPB, CC0.
-- Demo com 74.076 reclamações oficiais de 1 a 7 de janeiro de 2025.
-- Pipeline: `CSV oficial → Python/DuckDB → dbt → tópicos explicáveis → Parquet/JSON → React/ECharts`.
-- Volume não é taxa e a base não possui denominador de clientes ou transações.
-
-## Laboratório de evidências
-
-Todas as páginas usam cinco lentes complementares, sem repetir os números dos cards. A página de comando cobre:
-
-- **Perfil diário** mostra maior dia observado, amplitude e média descritiva sem alegar controle estatístico com apenas sete dias.
-- **Drivers** atribui mudanças absolutas contra a janela anterior aos produtos.
-- **Prazo** traduz a taxa elevada no volume estimado de exceções remanescentes.
-- **Concentração** calcula participação do Top 3 e HHI sem tratar volume como nota de qualidade.
-- **Cenário** estima o efeito operacional de reduzir atrasos; não é previsão nem afirmação causal.
-
-Os laboratórios secundários são próprios para momento e triagem de temas, exceções e sensibilidade de SLA, cobertura e lacunas de revisão textual, contexto comparável de produto/geografia/empresa e completude, limites, reconciliação e prontidão das evidências.
-
-## Execução
-
-### Clearline 2.0: laboratório semântico de relatos
-
-Abra **Laboratório Semântico** na navegação existente ou use `/?view=semantic&lang=pt` (`lang=en` para inglês). Compare as regras por palavras-chave com inferência real de similaridade semântica MiniLM q8 / WASM no navegador, revise 200 relatos públicos CFPB rastreáveis, aplique/desfaça correções na sessão da aba e exporte o recorte atual em CSV/JSON. Uma área isolada para colar texto em inglês usa o mesmo modelo local sem entrar nas contagens ou exportações CFPB. O download do modelo começa apenas com uma ação explícita de análise; o texto é processado localmente. Os painéis existentes funcionam sem o modelo.
-
-A revisão do modelo e o runtime Transformers.js 3.8.1 estão fixados. Similaridade não é probabilidade; resultados fracos ou próximos ficam incertos. A amostra inclui deliberadamente mais exceções de produto e prazo e não é representativa. Os indicadores operacionais usam resposta no prazo e compensação monetária, sem inventar duração de resolução ou valores de reembolso. Consulte o [método, procedência, avaliação e guia de QA do owner](docs/SEMANTIC_LAB.md).
-
-```powershell
-python -m venv .venv
-.venv\Scripts\pip install -r requirements.txt
-npm install
-python -m pipeline download --date-min 2025-01-01 --date-max 2025-01-07
-python -m pipeline build
+```sh
+npm ci
 npm run dev
 ```
 
-O case demonstra governança de evidências, métricas de resposta, análise textual interpretável, interface bilíngue e limitações explícitas. [Contato](mailto:victorn198@outlook.com).
-## Inovação de design
+Abra o endereço que o Vite indicar. Os dados preparados já estão no repositório: o painel operacional não exige baixar o CSV do CFPB, instalar Python, carregar modelo ou iniciar um servidor de banco de dados. Use `npm test` para os testes de frontend e `npm run build` para gerar o pacote de produção.
 
-O **Gráfico de Controle de Sinais** separa variação esperada de dias acima de um limite estatístico de atenção. Ele apoia triagem sem apresentar volume de reclamações como causalidade, prevalência ou nota de qualidade da empresa.
+**De onde saem os números:** Python e DuckDB transformam um CSV do CFPB em Parquet e JSON. Um [modelo dbt separado](models/mart_response_performance.sql) projeta o resumo empresa–produto; ele não grava o Parquet publicado. A interface React consulta os dados derivados localmente no navegador. Para reconstruir os dados, siga o [contrato do pipeline](pipeline/CONTEXT.md).
+
+**Fonte e limites:** o [banco de reclamações do CFPB](https://www.consumerfinance.gov/data-research/consumer-complaints/) não representa estatisticamente a experiência de todos os consumidores. Em [14 de agosto de 2026](https://www.consumerfinance.gov/about-us/newsroom/the-cfpb-to-cease-discretionary-publication-of-complaint-narratives-and-visualizations/), o CFPB anunciou que deixaria de publicar relatos no banco. A cobertura narrativa apresentada é um indicador do recorte histórico de janeiro de 2025, não uma garantia de acesso atual aos textos. Nenhum relato individual é necessário para reproduzir este caso.
+
+[Guia do painel](docs/DASHBOARD_GUIDE.pt-BR.md) · [Dicionário de métricas](docs/METRIC_CATALOG.md) · [Mapa do projeto](CONTEXT.md)

@@ -15,7 +15,6 @@ env.cacheDir = resolve(root, '.model-cache')
 env.allowLocalModels = false
 env.useBrowserCache = false
 const synthetic = JSON.parse(await readFile(resolve(root, 'tests/fixtures/semantic-synthetic.json'), 'utf8'))
-const dataset = JSON.parse(await readFile(resolve(root, 'public/data/narrative-lab.json'), 'utf8'))
 let lastFile = ''
 const started = performance.now()
 const extractor = await pipeline('feature-extraction', MODEL.id, {
@@ -23,15 +22,14 @@ const extractor = await pipeline('feature-extraction', MODEL.id, {
   progress_callback: progress => { if (progress.status === 'done' && progress.file !== lastFile) { lastFile = progress.file; console.log(`Loaded ${progress.file}`) } },
 })
 const results = {}
-await infer(extractor, [...synthetic.cases, ...dataset.rows], (id, result, done) => {
+await infer(extractor, synthetic.cases, (id, result, done) => {
   results[id] = result
-  if (done % 25 === 0) console.log(`Computed ${done}/${synthetic.cases.length + dataset.rows.length}`)
+  if (done === synthetic.cases.length) console.log(`Computed ${done}/${synthetic.cases.length}`)
 })
 await extractor.dispose()
 const cases = synthetic.cases.map(row => ({ ...row, baseline: baseline(row.narrative), semantic: results[row.id] }))
 const correct = cases.filter(row => row.semantic.label === row.expected).length
 const accepted = cases.filter(row => row.semantic.label !== 'uncertain')
-const real = dataset.rows.map(row => ({ id: row.id, baseline: baseline(row.narrative), semantic: results[row.id] }))
 const report = {
   createdAt: new Date().toISOString(), model: MODEL,
   execution: { runtime: process.version, device: 'cpu', note: 'Actual q8 ONNX inference in Node using the same infer()/classify() core as the browser worker. Browser WASM execution and network privacy require owner QA.' },
@@ -39,11 +37,8 @@ const report = {
   synthetic: { kind: synthetic.kind, total: cases.length, correct, baselineCorrect: cases.filter(row => row.baseline === row.expected).length,
     uncertain: cases.length - accepted.length, coverage: accepted.length / cases.length,
     accuracyIncludingAbstentions: correct / cases.length, acceptedAccuracy: accepted.length ? correct / accepted.length : null, cases },
-  publicSample: { datasetVersion: dataset.meta.version, total: real.length,
-    uncertain: real.filter(row => row.semantic.label === 'uncertain').length,
-    disagreements: real.filter(row => row.semantic.label !== 'uncertain' && row.semantic.label !== row.baseline).length,
-    accuracy: null, note: 'Unannotated public narratives. Disagreement is not accuracy or proof of improvement.', results: real },
+
 }
-const target = resolve(root, 'docs/semantic-evaluation.json')
+const target = resolve(root, '.tmp/synthetic-evaluation.json')
 await writeFile(target, JSON.stringify(report, null, 2) + '\n')
-console.log(JSON.stringify({ report: target, seconds: report.seconds, synthetic: { total: cases.length, correct, baselineCorrect: report.synthetic.baselineCorrect, uncertain: report.synthetic.uncertain }, publicSample: { total: real.length, uncertain: report.publicSample.uncertain, disagreements: report.publicSample.disagreements } }, null, 2))
+console.log(JSON.stringify({ report: target, seconds: report.seconds, synthetic: { total: cases.length, correct, baselineCorrect: report.synthetic.baselineCorrect, uncertain: report.synthetic.uncertain } }, null, 2))

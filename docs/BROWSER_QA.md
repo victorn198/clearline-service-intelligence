@@ -1,17 +1,17 @@
-# Browser verification — 2026-10-31
+# Clearline | browser evidence and its limits
 
-The owner exercised the real application in the Codex in-app Chromium browser, not a mocked worker.
+Do not carry a successful check of an older page or model forward as a result for a new release. For the revised checkout’s runtime choices, parity checks and measurements, use the [architecture record](ARCHITECTURE.md). The [demo guide](DEMO_GUIDE.md) supplies expected aggregate values that can also be checked without a browser.
 
-- Direct `?view=semantic&lang=pt` opens the Portuguese laboratory; English is independently selectable.
-- The pinned q8 model completed all **200** source narratives using the actual browser WASM worker. The UI reported **83** baseline/model disagreements and **60** uncertain results. These counts are observations, not accuracy scores.
-- A manual category correction increased the human-correction count from 0 to 1; undo restored it to 0 without changing the model outputs.
-- A synthetic visitor sentence about an unauthorized card account received `Identity & fraud`, cosine **0.731**, margin **0.226**. The source sample stayed at 200 records. The visitor text was not included in the source export.
-- Applying the `Student loan` product filter and downloading JSON produced **22** source records, all with the same product, computed model state, pinned model revision, WASM metadata and no human override after undo.
-- Original Service Command returned to an enabled, queryable state without console errors after leaving the laboratory.
-- At a 390px test viewport the laboratory body fitted its available width; wide data tables use their own scrolling.
+## Deployed origin observed on 21 December 2026
 
-The native CPU evaluation in `semantic-evaluation.json` reports 85 disagreements and 58 abstentions on the same unannotated sample. The browser observations differ slightly. Both are retained: threshold decisions must not be assumed identical across ONNX runtimes, and neither run supplies human-labelled ground truth for the CFPB sample. No thresholds were adjusted to improve these counts.
+A fresh anonymous Chromium reached the [public site](https://clearline-service-intelligence.pages.dev/) (HTTP 200), rendered Service Command and navigated to Response Performance. At a 390-pixel viewport the body width was 390 pixels. In a separate visit, requesting `?view=semantic&lang=pt` returned Service Command in English with six operational destinations, not the local synthetic lab. In that session History remained disabled for at least 30 seconds while the page calculated. The filtered value of 114 **was not verified on that hosted visit**; it was verified against the checked-in mart. These observations describe the deployment at the time, not all users’ latency or the branch awaiting publication.
 
-Privacy verification consists of the actual local inference exercise and inspection of the application/worker code. No application endpoint uploads narrative text; remote requests load the public dataset and pinned model/runtime assets. A separate network-proxy capture was not performed.
+## Historical local check, 31 October 2026
 
-These are local application checks. Hosted-origin, iframe integration and publication results are recorded separately by the owner.
+An earlier, different build was exercised in Chromium on the owner’s computer. Its local browser model ran; filter, export, correction and undo were exercised, and the page fitted a 390-pixel viewport. That build used a different input corpus than the synthetic-only release. The old run does **not** establish present sample counts, model accuracy, present privacy behavior or hosted availability.
+
+## How to interpret current checks
+
+- For the operations worker, test a fresh session: load the scoped result, switch period and product, then compare counts with the SQL on the same extract. A rendered page or an HTTP 200 alone does not establish that the worker calculated a valid result.
+- In Data Trust, **Verify mart file** compares downloaded bytes with the versioned hash and displays the row count stored in the index. This is not a second in-browser SQL count. The derived operational SQLite database has its own hash check before queries run.
+- For the opt-in synthetic lab, distinguish a real browser-model run from a mocked worker test. Neither supplies labeled ground truth for actual consumers. Do not record individual complaint text or treat model labels as CFPB facts.

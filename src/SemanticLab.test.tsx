@@ -6,7 +6,7 @@ import { MODEL, sessionKey, TAXONOMY, type SemanticResult } from './semantic/cor
 
 // Explicit synthetic UI fixtures. No test double is shipped to the application.
 const records = Array.from({ length: 18 }, (_, i) => ({ id: `SYNTHETIC-${i}`, receivedAt: '2025-01-01', sentAt: '2025-01-02', product: i < 16 ? 'Card' : 'Loan', issue: 'Synthetic issue', company: 'Synthetic company', state: 'CA', timely: i !== 0, monetaryRelief: i === 0, companyResponse: 'Closed with explanation', narrative: `Synthetic narrative ${i}: a payment is missing.`, baseline: 'Payments & fees', sourceUrl: `https://example.org/synthetic/${i}` }))
-const data = { meta: { version: 'synthetic-ui-v1', sampleSize: records.length, source: 'SYNTHETIC UI fixture', sourceUrl: 'https://example.org', sourceSha256: 'test', eligibleNarratives: records.length, selection: 'SYNTHETIC test only', period: { min: '2025-01-01', max: '2025-01-02' } }, rows: records }
+const data = { meta: { kind: 'synthetic', version: 'synthetic-ui-v1', sampleSize: records.length, source: 'SYNTHETIC UI fixture', sourceUrl: 'https://example.org', sourceSha256: 'test', eligibleNarratives: records.length, selection: 'SYNTHETIC test only', period: { min: '2025-01-01', max: '2025-01-02' } }, rows: records }
 const computed: SemanticResult = { label: 'access', topLabel: 'access', similarity: .55, margin: .09, scores: TAXONOMY.map(t => ({ label: t.id, score: t.id === 'access' ? .55 : .1 })) }
 class TestWorker {
   static instances: TestWorker[] = []
@@ -35,7 +35,7 @@ describe('laboratory interactions without a browser or remote inference', () => 
     render(<SemanticLab lang="en"/>); await loaded()
     expect(TestWorker.instances).toHaveLength(0)
     expect(fetch).toHaveBeenCalledTimes(1)
-    expect(String(vi.mocked(fetch).mock.calls[0][0])).toContain('data/narrative-lab.json')
+    expect(String(vi.mocked(fetch).mock.calls[0][0])).toContain('data/semantic-examples.json')
     expect(screen.getAllByText('Not run')).toHaveLength(15)
     expect((screen.getByRole('button', { name: 'CSV · 18' }) as HTMLButtonElement).disabled).toBe(false)
   })
@@ -57,7 +57,8 @@ describe('laboratory interactions without a browser or remote inference', () => 
   it('shows a model error while preserving baseline and completed evidence, and allows retry', async () => {
     render(<SemanticLab lang="en"/>); fireEvent.click(await loaded())
     act(() => TestWorker.instances[0].emit({ type: 'error', message: 'SYNTHETIC network error' }))
-    expect(screen.getByRole('alert').textContent).toContain('SYNTHETIC network error')
+    expect(screen.getByRole('alert').textContent).toContain('Model failed to load or run')
+    expect(screen.queryByText('SYNTHETIC network error')).toBeNull()
     expect(screen.getAllByText('Not run')).toHaveLength(15)
     fireEvent.click(screen.getByRole('button', { name: 'Analyse with model' }))
     expect(TestWorker.instances).toHaveLength(2)
@@ -65,7 +66,7 @@ describe('laboratory interactions without a browser or remote inference', () => 
   it('applies and undoes a human correction without replacing computed results, and restores it on remount', async () => {
     sessionStorage.setItem(sessionKey(data.meta.version), JSON.stringify({ results: { [records[0].id]: computed }, overrides: {} }))
     const view = render(<SemanticLab lang="en"/>); await loaded()
-    const review = screen.getByRole('region', { name: 'Original narrative and human review' })
+    const review = screen.getByRole('region', { name: 'Synthetic example and human review' })
     fireEvent.change(within(review).getByLabelText('Human correction'), { target: { value: 'identity' } })
     fireEvent.click(within(review).getByRole('button', { name: 'Apply correction' }))
     await waitFor(() => expect(JSON.parse(sessionStorage.getItem(sessionKey(data.meta.version))!).overrides[records[0].id].label).toBe('identity'))
@@ -79,7 +80,7 @@ describe('laboratory interactions without a browser or remote inference', () => 
   })
   it('exports the current filter across pagination and reflects edits rather than exporting all source rows', async () => {
     render(<SemanticLab lang="en"/>); await loaded()
-    fireEvent.change(screen.getByLabelText('Product'), { target: { value: 'Card' } })
+    fireEvent.change(screen.getByLabelText('Exercise set'), { target: { value: 'Card' } })
     fireEvent.click(screen.getByRole('button', { name: 'CSV · 16' }))
     expect(blob?.type).toBe('text/csv;charset=utf-8')
     expect(savedFilename).toContain('-16.csv')
@@ -93,13 +94,14 @@ describe('laboratory interactions without a browser or remote inference', () => 
   })
   it('exports JSON with actual filtered rows, filters and provenance and no invented model results', async () => {
     render(<SemanticLab lang="en"/>); await loaded()
-    fireEvent.change(screen.getByLabelText('Operational / review flag'), { target: { value: 'untimely' } })
+    fireEvent.change(screen.getByLabelText('Search example ID or text'), { target: { value: 'SYNTHETIC-0' } })
     fireEvent.click(screen.getByRole('button', { name: 'JSON · 1' }))
     const text = await new Promise<string>(resolve => { const reader = new FileReader(); reader.onload = () => resolve(String(reader.result)); reader.readAsText(blob!) })
     const exported = JSON.parse(text)
     expect(exported.rowCount).toBe(1)
-    expect(exported.filters.flag).toBe('untimely')
-    expect(exported.rows[0]).toMatchObject({ complaint_id: 'SYNTHETIC-0', model_status: 'not_run', semantic_label: null, effective_method: 'keyword_rules' })
+    expect(exported.filters).not.toHaveProperty('query')
+    expect(exported.dataset.kind).toBe('synthetic')
+    expect(exported.rows[0]).toMatchObject({ example_id: 'SYNTHETIC-0', model_status: 'not_run', semantic_label: null, effective_method: 'keyword_rules' })
     expect(exported.model.revision).toBe(MODEL.revision)
   })
   it('runs pasted English text through the same local worker without entering CFPB counts, session state or exports', async () => {

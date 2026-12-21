@@ -1,0 +1,464 @@
+{
+  "limitations": {
+    "en": "Complaint volume is not a rate and cannot measure company quality without customer or transaction exposure. Published narratives are consumer accounts scrubbed by CFPB.",
+    "pt": "Volume de reclamações não é taxa e não mede qualidade sem exposição de clientes ou transações. Relatos publicados são versões dos consumidores tratadas pelo CFPB."
+  },
+  "pages": [
+    {
+      "id": "service",
+      "title": {
+        "en": "Service Command",
+        "pt": "Comando de Atendimento"
+      },
+      "eyebrow": {
+        "en": "Operational overview",
+        "pt": "Visão operacional"
+      },
+      "question": {
+        "en": "Which service issues require operational attention now?",
+        "pt": "Quais problemas de atendimento exigem atenção operacional agora?"
+      },
+      "trendTitle": {
+        "en": "Complaint intake",
+        "pt": "Entrada de reclamações"
+      },
+      "breakdownTitle": {
+        "en": "Product mix",
+        "pt": "Mix de produtos"
+      },
+      "detailTitle": {
+        "en": "Priority issue queue",
+        "pt": "Fila de problemas prioritários"
+      },
+      "finding": {
+        "en": "Volume is an intake signal, not a company quality score; response behavior provides the actionable context.",
+        "pt": "Volume é um sinal de entrada, não uma nota de qualidade da empresa; o comportamento de resposta traz o contexto acionável."
+      },
+      "action": {
+        "en": "Prioritize high-volume product-issue pairs with weaker timely-response performance.",
+        "pt": "Priorize pares produto-problema de alto volume com pior desempenho de resposta no prazo."
+      },
+      "metrics": [
+        {
+          "id": "complaints",
+          "label": {
+            "en": "Complaints received",
+            "pt": "Reclamações recebidas"
+          },
+          "format": "integer",
+          "improvement": "down"
+        },
+        {
+          "id": "timely",
+          "label": {
+            "en": "Timely response",
+            "pt": "Resposta no prazo"
+          },
+          "format": "percent",
+          "improvement": "up"
+        },
+        {
+          "id": "companies",
+          "label": {
+            "en": "Companies represented",
+            "pt": "Empresas representadas"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        },
+        {
+          "id": "narratives",
+          "label": {
+            "en": "Narrative coverage",
+            "pt": "Cobertura de relatos"
+          },
+          "format": "percent",
+          "improvement": "up"
+        },
+        {
+          "id": "relief",
+          "label": {
+            "en": "Monetary relief share",
+            "pt": "Parcela com compensação"
+          },
+          "format": "percent",
+          "improvement": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "issues",
+      "title": {
+        "en": "Emerging Issues",
+        "pt": "Problemas Emergentes"
+      },
+      "eyebrow": {
+        "en": "Change detection",
+        "pt": "Detecção de mudança"
+      },
+      "question": {
+        "en": "Which complaint themes are gaining operational relevance?",
+        "pt": "Quais temas de reclamação estão ganhando relevância operacional?"
+      },
+      "trendTitle": {
+        "en": "Active issue categories",
+        "pt": "Categorias de problema ativas"
+      },
+      "breakdownTitle": {
+        "en": "Issue concentration",
+        "pt": "Concentração de problemas"
+      },
+      "detailTitle": {
+        "en": "Issue evidence",
+        "pt": "Evidências dos problemas"
+      },
+      "finding": {
+        "en": "Issue taxonomy reveals where customer friction concentrates without claiming causal harm.",
+        "pt": "A taxonomia mostra onde o atrito se concentra sem afirmar dano causal."
+      },
+      "action": {
+        "en": "Track issue share and response performance together before escalating an emerging theme.",
+        "pt": "Acompanhe participação do problema e desempenho de resposta antes de escalar um tema emergente."
+      },
+      "metrics": [
+        {
+          "id": "complaints",
+          "label": {
+            "en": "Complaints received",
+            "pt": "Reclamações recebidas"
+          },
+          "format": "integer",
+          "improvement": "down"
+        },
+        {
+          "id": "issues",
+          "label": {
+            "en": "Issue categories",
+            "pt": "Categorias de problema"
+          },
+          "format": "integer",
+          "improvement": "down"
+        },
+        {
+          "id": "top_issue_share",
+          "label": {
+            "en": "Leading issue share",
+            "pt": "Participação do tema líder"
+          },
+          "format": "percent",
+          "improvement": "down"
+        },
+        {
+          "id": "timely",
+          "label": {
+            "en": "Timely response",
+            "pt": "Resposta no prazo"
+          },
+          "format": "percent",
+          "improvement": "up"
+        }
+      ]
+    },
+    {
+      "id": "response",
+      "title": {
+        "en": "Response Performance",
+        "pt": "Desempenho de Resposta"
+      },
+      "eyebrow": {
+        "en": "Service control",
+        "pt": "Controle de atendimento"
+      },
+      "question": {
+        "en": "Are companies responding consistently within the CFPB process window?",
+        "pt": "As empresas respondem de forma consistente dentro do prazo do processo CFPB?"
+      },
+      "trendTitle": {
+        "en": "Daily timely-response rate",
+        "pt": "Taxa diária de resposta no prazo"
+      },
+      "breakdownTitle": {
+        "en": "Response outcomes",
+        "pt": "Resultados das respostas"
+      },
+      "detailTitle": {
+        "en": "Company-product context",
+        "pt": "Contexto empresa-produto"
+      },
+      "finding": {
+        "en": "Company comparisons are restricted to operational response metrics and minimum sample sizes.",
+        "pt": "Comparações entre empresas ficam restritas a métricas operacionais e amostras mínimas."
+      },
+      "action": {
+        "en": "Investigate company-product combinations with adequate volume and below-peer timeliness.",
+        "pt": "Investigue combinações empresa-produto com volume adequado e pontualidade abaixo dos pares."
+      },
+      "metrics": [
+        {
+          "id": "timely",
+          "label": {
+            "en": "Timely response",
+            "pt": "Resposta no prazo"
+          },
+          "format": "percent",
+          "improvement": "up"
+        },
+        {
+          "id": "untimely",
+          "label": {
+            "en": "Untimely responses",
+            "pt": "Respostas fora do prazo"
+          },
+          "format": "integer",
+          "improvement": "down"
+        },
+        {
+          "id": "relief",
+          "label": {
+            "en": "Monetary relief share",
+            "pt": "Parcela com compensação"
+          },
+          "format": "percent",
+          "improvement": "neutral"
+        },
+        {
+          "id": "companies",
+          "label": {
+            "en": "Companies represented",
+            "pt": "Empresas representadas"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        },
+        {
+          "id": "responses",
+          "label": {
+            "en": "Response outcomes",
+            "pt": "Resultados de resposta"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "narratives",
+      "title": {
+        "en": "Narrative Explorer",
+        "pt": "Explorador de Relatos"
+      },
+      "eyebrow": {
+        "en": "Explainable text signal",
+        "pt": "Sinal textual explicável"
+      },
+      "question": {
+        "en": "Which keyword groups appear in this scope, and how much narrative coverage is there?",
+        "pt": "Quais grupos de palavras aparecem no recorte e qual é a cobertura de relatos?"
+      },
+      "trendTitle": {
+        "en": "Published narratives by day",
+        "pt": "Relatos publicados por dia"
+      },
+      "breakdownTitle": {
+        "en": "Explainable topic groups",
+        "pt": "Grupos de tópicos explicáveis"
+      },
+      "detailTitle": {
+        "en": "Aggregate topic evidence",
+        "pt": "Evidência agregada por tópico"
+      },
+      "finding": {
+        "en": "Keyword topic groups support triage but do not replace human review or establish truth.",
+        "pt": "Grupos por palavras-chave apoiam triagem, mas não substituem revisão humana nem estabelecem verdade."
+      },
+      "action": {
+        "en": "Compare text availability before interpreting the keyword groups. No individual text is included here.",
+        "pt": "Compare a disponibilidade de texto antes de interpretar os grupos. Nenhum relato individual é incluído aqui."
+      },
+      "metrics": [
+        {
+          "id": "narrative_count",
+          "label": {
+            "en": "Published narratives",
+            "pt": "Relatos publicados"
+          },
+          "format": "integer",
+          "improvement": "up"
+        },
+        {
+          "id": "narratives",
+          "label": {
+            "en": "Narrative coverage",
+            "pt": "Cobertura de relatos"
+          },
+          "format": "percent",
+          "improvement": "up"
+        },
+        {
+          "id": "topics",
+          "label": {
+            "en": "Explainable topics",
+            "pt": "Tópicos explicáveis"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        },
+        {
+          "id": "missing_narratives",
+          "label": {
+            "en": "Records without narrative",
+            "pt": "Registros sem relato"
+          },
+          "format": "integer",
+          "improvement": "down"
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "title": {
+        "en": "Product & Geography",
+        "pt": "Produto e Geografia"
+      },
+      "eyebrow": {
+        "en": "Context, not league tables",
+        "pt": "Contexto, não ranking"
+      },
+      "question": {
+        "en": "How do product and geography change the service picture?",
+        "pt": "Como produto e geografia mudam o cenário de atendimento?"
+      },
+      "trendTitle": {
+        "en": "Jurisdictions active by day",
+        "pt": "Jurisdições ativas por dia"
+      },
+      "breakdownTitle": {
+        "en": "Jurisdiction context",
+        "pt": "Contexto por jurisdição"
+      },
+      "detailTitle": {
+        "en": "Product and issue context",
+        "pt": "Contexto de produto e problema"
+      },
+      "finding": {
+        "en": "Complaint mix varies by product and geography, making unsegmented company rankings misleading.",
+        "pt": "O mix varia por produto e geografia, tornando rankings não segmentados enganosos."
+      },
+      "action": {
+        "en": "Compare like-for-like product, period and geography before allocating service capacity.",
+        "pt": "Compare produto, período e geografia equivalentes antes de alocar capacidade de atendimento."
+      },
+      "metrics": [
+        {
+          "id": "complaints",
+          "label": {
+            "en": "Complaints in scope",
+            "pt": "Reclamações no recorte"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        },
+        {
+          "id": "states",
+          "label": {
+            "en": "Jurisdictions represented",
+            "pt": "Jurisdições representadas"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        },
+        {
+          "id": "products",
+          "label": {
+            "en": "Products",
+            "pt": "Produtos"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        },
+        {
+          "id": "companies",
+          "label": {
+            "en": "Companies represented",
+            "pt": "Empresas representadas"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "trust",
+      "title": {
+        "en": "Data Trust",
+        "pt": "Confiança dos Dados"
+      },
+      "eyebrow": {
+        "en": "Evidence governance",
+        "pt": "Governança de evidências"
+      },
+      "question": {
+        "en": "What can and cannot be concluded from public complaint data?",
+        "pt": "O que pode e não pode ser concluído com dados públicos de reclamações?"
+      },
+      "trendTitle": {
+        "en": "Critical-field completeness",
+        "pt": "Completude dos campos críticos"
+      },
+      "breakdownTitle": {
+        "en": "Product coverage",
+        "pt": "Cobertura de produtos"
+      },
+      "detailTitle": {
+        "en": "Quality checks",
+        "pt": "Verificações de qualidade"
+      },
+      "finding": {
+        "en": "The database is not statistically representative and has no customer or transaction denominator.",
+        "pt": "A base não é estatisticamente representativa e não possui denominador de clientes ou transações."
+      },
+      "action": {
+        "en": "Never label a company best or worst from raw complaint volume; disclose recency and publication limitations.",
+        "pt": "Nunca classifique empresa como melhor ou pior pelo volume bruto; divulgue limitações de recência e publicação."
+      },
+      "metrics": [
+        {
+          "id": "rows",
+          "label": {
+            "en": "Rows modeled",
+            "pt": "Linhas modeladas"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        },
+        {
+          "id": "products",
+          "label": {
+            "en": "Products",
+            "pt": "Produtos"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        },
+        {
+          "id": "companies",
+          "label": {
+            "en": "Companies represented",
+            "pt": "Empresas representadas"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        },
+        {
+          "id": "days",
+          "label": {
+            "en": "Coverage days",
+            "pt": "Dias cobertos"
+          },
+          "format": "integer",
+          "improvement": "neutral"
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,9 @@
 # Operational dashboard | trace a selected population
 
-**Inputs.** [UI types](types.ts), [DuckDB browser queries](queryMart.ts), [published marts](../public/data/), and the [metric catalog](../docs/METRIC_CATALOG.md). For semantic review behavior, go to [the lab contract](semantic/CONTEXT.md) instead; inference is not needed to render the operational dashboard.
+**Inputs.** [Scope, metric and drill SQL](martQuery.ts), [UI types](types.ts) and the [metric catalog](../docs/METRIC_CATALOG.md). The worker consumes the [browser index](../public/data/operational-index.json), which binds a SQLite projection to two released Parquets. For semantic review, use [the separate contract](semantic/CONTEXT.md); the model is not needed to render any operational view.
 
-**Process.**
-1. Reproduce the view through [App.tsx](App.tsx). Follow the filter, previous-period window, and drill depth to the selected population in the query.
-2. Update the appropriate component, [analytical helper](innovation.tsx), or [locale](i18n.ts). Check both languages if any label or navigation changes.
+**Process.** Reproduce filters on one of the six views in [App](App.tsx). Follow the [query client](operationalClient.ts) to the dedicated [worker](operational.worker.ts). It validates a release fingerprint, decompresses the approved projection and evaluates SQL without a data server or remote engine. Code and snapshots are separate: update the [builder](../tools/build_operational_index.py) only if the projection changes. Don't fill a missing comparison or failed query with zero.
 
-**Outputs.** Updated source and tests for one operational interaction. The [dashboard guide](../docs/DASHBOARD_GUIDE.md) describes user-visible behavior; adjust it if that behavior changes. No raw complaint data or new model artifact is an output of UI work.
+**Outputs.** Updated query, component, locale and applicable tests. No raw record or pasted narrative is a browser projection output. For changes to the data contract, regenerate via `python tools/build_operational_index.py --write` **after** validating the two source marts; check with `--check` before building. For change in visible workflow, update the [dashboard guide](../docs/DASHBOARD_GUIDE.md).
 
-**Check.** For dashboard math and navigation run `npm test`; exercise changed browser flows with `npm run test:e2e` using the [Playwright coverage](../tests/e2e/app.spec.ts). A passing unit test alone is not a browser result.
+**Checks.** `npm test`, `node --test tests/*.mjs`, `npm run build`, then `npm run test:e2e`. Browser tests use the built app locally. The [integrity verifier](MartVerifier.tsx) checks downloaded bytes against the release receipt and displays its row count; it doesn't independently count the Parquet in-browser.

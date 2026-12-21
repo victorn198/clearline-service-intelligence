@@ -34,13 +34,13 @@ export const TAXONOMY = [
 export type Topic = typeof TAXONOMY[number]['id']
 export type Label = Topic | 'uncertain'
 export type Narrative = {
-  id: string; receivedAt: string; sentAt: string; product: string; issue: string;
-  company: string; state: string; timely: boolean | null; companyResponse: string;
-  monetaryRelief: boolean; narrative: string; baseline: string; sourceUrl: string;
+  id: string; narrative: string; product: string;
+  // Optional attributes of archived fixtures; never emitted by the public example builder.
+  receivedAt?: string; sentAt?: string; issue?: string; company?: string; state?: string;
+  timely?: boolean | null; companyResponse?: string; monetaryRelief?: boolean | null; baseline?: string; sourceUrl?: string;
 }
 export type Dataset = { meta: {
-  version: string; sampleSize: number; source: string; sourceUrl: string; sourceSha256: string;
-  eligibleNarratives: number; selection: string; period: { min: string; max: string };
+  kind: 'synthetic'; version: string; sampleSize: number; source: string; sourceSha256: string; selection: string;
 }; rows: Narrative[] }
 export type SemanticResult = { label: Label; topLabel: Topic; similarity: number; margin: number; scores: { label: Topic; score: number }[] }
 export type Override = { label: Topic; at: string }
@@ -90,18 +90,18 @@ export function filterRows(rows: EvidenceRow[], filters: Filters): EvidenceRow[]
   return rows.filter(row => (!filters.category || row.effectiveLabel === filters.category)
     && (!filters.product || row.product === filters.product)
     && (!query || `${row.id} ${row.narrative} ${row.company} ${row.issue}`.toLowerCase().includes(query))
-    && (!filters.flag || ({ untimely: row.timely === false, relief: row.monetaryRelief,
+    && (!filters.flag || ({ untimely: row.timely === false, relief: row.monetaryRelief === true,
       disagreement: row.disagreement, uncertain: row.semantic?.label === 'uncertain',
       review: row.needsReview, corrected: !!row.override, pending: !row.semantic } as Record<string, boolean | undefined>)[filters.flag]))
 }
 export function aggregate(rows: EvidenceRow[]) {
-  const computed = rows.filter(r => r.semantic), knownTimely = rows.filter(r => r.timely !== null)
+  const computed = rows.filter(r => r.semantic), knownTimely = rows.filter(r => r.timely != null), knownRelief = rows.filter(r => r.monetaryRelief != null)
   return { total: rows.length, computed: computed.length, corrected: rows.filter(r => r.override).length,
     uncertain: computed.filter(r => r.semantic?.label === 'uncertain').length,
     disagreement: computed.filter(r => r.disagreement).length, review: rows.filter(r => r.needsReview).length,
     timelyRate: knownTimely.length ? knownTimely.filter(r => r.timely).length / knownTimely.length : null,
     untimely: rows.filter(r => r.timely === false).length,
-    reliefRate: rows.length ? rows.filter(r => r.monetaryRelief).length / rows.length : null,
+    reliefRate: knownRelief.length ? knownRelief.filter(r => r.monetaryRelief).length / knownRelief.length : null,
     categories: [...TAXONOMY.map(t => t.id), 'uncertain' as const].map(label => ({ label,
       baseline: rows.filter(r => r.baselineLabel === label).length,
       semantic: computed.filter(r => r.semantic?.label === label).length,
@@ -122,11 +122,9 @@ export function sessionKey(dataset: string) {
 }
 export function exportRecords(rows: EvidenceRow[], dataset: string) {
   return rows.map(row => ({
-    complaint_id: row.id, dataset_version: dataset, source: 'CFPB Consumer Complaint Database', source_url: row.sourceUrl,
-    received_at: row.receivedAt, sent_to_company_at: row.sentAt, product: row.product, issue: row.issue,
-    company: row.company, state: row.state, timely_response: row.timely, monetary_relief_indicator: row.monetaryRelief,
-    company_response: row.companyResponse, narrative: row.narrative,
-    baseline_label: row.baselineLabel, baseline_method: 'keyword_rules', baseline_version: 'pipeline/topics.py:v1',
+    example_id: row.id, dataset_version: dataset, source: 'ClearLine authored synthetic exercises',
+    exercise_group: row.product, narrative: row.narrative,
+    baseline_label: row.baselineLabel, baseline_method: 'keyword_rules', baseline_version: MODEL.taxonomyVersion,
     semantic_label: row.semantic?.label ?? null, semantic_method: row.semantic ? MODEL.method : null,
     semantic_top_label: row.semantic?.topLabel ?? null, cosine_similarity: row.semantic?.similarity ?? null,
     cosine_margin: row.semantic?.margin ?? null, semantic_scores: row.semantic ? JSON.stringify(row.semantic.scores) : null,

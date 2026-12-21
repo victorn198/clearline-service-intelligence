@@ -15,6 +15,8 @@ describe('Clearline analytical contracts', () => {
   it('uses all scoped complaints as the concentration denominator', () => {
     const result=concentration([{name:'A',value:30},{name:'B',value:20}],200)
     expect(result.top3Share).toBe(.25)
-    expect(result.hhi).toBeCloseTo(325)
+    expect(result.hhi).toBeUndefined() // Only a subset of the distribution is visible.
+    expect(concentration([{name:'first', value:30}],200,632).hhi).toBe(632)
+    expect(concentration([{name:'all', value:200}],200).hhi).toBe(10000)
   })
 })

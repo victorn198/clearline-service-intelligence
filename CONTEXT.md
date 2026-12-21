@@ -1,9 +1,10 @@
-# Clearline | follow the evidence
+# ClearLine | follow the evidence
 
-**Form: a system map.** The operational dashboard and the optional semantic lab share an interface, not a denominator. Changing keyword classification or a browser review must never silently change the official complaint counts.
+**What this project does.** Choose a complaint queue to review using counts, denominators and actual response labels, not quality rankings. The [seven-day audit](docs/DATA_AUDIT.md) covers a bounded historical extract, not a live national feed.
 
-- [Complaint pipeline](pipeline/CONTEXT.md): the scoped CFPB CSV feeds Python/DuckDB. Compact operational artifacts are versioned in [public/data](public/data/); raw extracts stay local.
-- [Dashboard](src/CONTEXT.md): consumes those marts and metadata for the six operational views. [Data model](docs/DATA_MODEL.md) owns the grain; the [metric catalog](docs/METRIC_CATALOG.md) owns interpretation.
-- [Semantic laboratory](src/semantic/CONTEXT.md): a separate curated narrative sample feeds browser inference and session-only review. [Semantic method](docs/SEMANTIC_LAB.md) owns the sample, model and evaluation conventions.
+- **Change a fact, grain or label:** start at the [complaint pipeline](pipeline/CONTEXT.md). Its two structured Parquets are the sources of truth for the dashboard release. The migration [receipt](public/data/snapshot_provenance.json) distinguishes archived input from a fresh source.
+- **Change a dashboard query, filter or navigation:** use the [browser contract](src/CONTEXT.md). The [projection tool](tools/build_operational_index.py) derives a compact SQLite copy without individual identifiers or narrative text. It is not a second independently maintained dataset.
+- **Change the optional lab:** use the [semantic contract](src/semantic/CONTEXT.md). Public exercises are authored and synthetic; user text is local to the tab. Neither group contributes to historical counts.
+- **Change delivery or performance:** the [architecture decision](docs/ARCHITECTURE.md) explains the boundary and timings. [Build staging](scripts/site-assets.mjs) writes only reviewed products. [CI](.github/workflows/verify.yml) verifies the data, interface and safe distribution with no production credentials.
 
-The [data audit](docs/DATA_AUDIT.md) explains source limitations; [browser QA](docs/BROWSER_QA.md) records observed behavior. Neither is a runtime input. Keep these paths stable: Vite loads the data URLs as published, tests open the same files, and dbt resolves model paths from [project configuration](dbt_project.yml).
+The [data model](docs/DATA_MODEL.md) owns grain, the [metric catalog](docs/METRIC_CATALOG.md) owns denominators, and the [product walkthrough](docs/DEMO_GUIDE.md) shows the actual prioritization question. For local setup, start at [README](README.md).

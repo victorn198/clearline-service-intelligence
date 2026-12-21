@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "file": "complaints-browser.bin",
+  "sha256": "2a4630bcfd17da201c30c3261801ccaa93b25895e6ff901e6fa1f4df7a20c8eb",
+  "source": {
+    "mart_complaints.parquet": {
+      "sha256": "eac0be954dc897d36b5691d8247100443e296977e5166c91ca61ed66c8500b27",
+      "rows": 74076
+    },
+    "mart_response_performance.parquet": {
+      "sha256": "4df5900172bf122406fc6a61805bfa513577559f393897d4481bf9ada4f04f8b",
+      "rows": 103
+    }
+  },
+  "columns": [
+    "received_date",
+    "product",
+    "company",
+    "state",
+    "issue",
+    "topic",
+    "company_response",
+    "timely",
+    "has_narrative",
+    "monetary_relief",
+    "key_complete",
+    "source_id_unique"
+  ]
+}

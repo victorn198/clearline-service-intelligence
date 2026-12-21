@@ -1,6 +1,6 @@
 # Leitura analítica do Clearline
 
-Snapshot: 01/01/2025 a 07/01/2025. O mart contém 74.076 reclamações públicas do CFPB, uma linha por `complaint_id`.
+Recorte de 1 a 7 de janeiro de 2025 pela data de recebimento. São 74.076 reclamações públicas do CFPB. O [exemplo reproduzível em SQL](DEMO_GUIDE.md#check-the-math) apresenta só resultados agregados.
 
 ## Resposta executiva
 
@@ -10,13 +10,17 @@ A queda de volume foi explicada principalmente por cobrança de dívidas (-331 r
 
 No histórico completo, relatórios de crédito ou outros relatórios pessoais representam 64.786 reclamações, 87,46% do total. Os três maiores produtos concentram 95,57% do volume. Essa concentração torna qualquer leitura geral fortemente dependente do mix de relatórios de crédito.
 
-Existem 320 respostas fora do prazo. Cobrança de dívidas responde por 114 delas (35,6%), relatórios de crédito por 73 (22,8%), empréstimos estudantis por 53 (16,6%) e gestão de dívida/crédito por 34 (10,6%). Juntos, esses quatro produtos representam 85,6% das exceções e formam a fila operacional mais defensável.
+Existem 320 respostas fora do prazo. Cobrança de dívidas responde por 114 delas (35,6%), relatórios de crédito por 73 (22,8%), empréstimos estudantis por 53 (16,6%) e gestão de dívida/crédito por 34 (10,6%). Juntos, esses quatro produtos concentram 85,6% das exceções. Para revisar o maior número de atrasos, comece por cobrança: 114/4.369 (2,61%) contra 73/64.786 (0,11%) em relatórios de crédito. Se o critério for a proporção, gestão de dívida/crédito tem 34/153 (22,22%), mas é uma fila menor. Nenhum desses valores é taxa por consumidor. O indicador descreve prazo de resposta, não data de resolução, dano confirmado ou pendência em aberto.
+
+## Dois campos de resposta, duas perguntas diferentes
+
+O **indicador de prazo** marca 320 exceções; somente 89 registros têm a **categoria de resposta** exata `Untimely response`. Não substitua um campo pelo outro. Da mesma forma, a categoria exata `Closed with monetary relief` aparece em **541 de 74.076 registros (0,73%)**. Outros **34.560** tiveram compensação *não monetária* e não devem ser contados como pagamentos. Não há valor em dinheiro no indicador. [Auditoria e reconciliação](DATA_AUDIT.md).
 
 ## Evidência narrativa
 
-Há 20.330 relatos publicados, cobertura de 27,44%. A ausência de narrativa em 72,56% das reclamações impede tratar os grupos textuais como visão completa da população.
+No recorte histórico, **20.330** registros (27,44%) tinham relato; 72,56% não tinham. Esses indicadores não constituem um acervo atual de textos. O [comunicado do CFPB de 14 de agosto de 2026](https://www.consumerfinance.gov/about-us/newsroom/the-cfpb-to-cease-discretionary-publication-of-complaint-narratives-and-visualizations/) distingue a base de reclamações da sala de leitura FOIA. O [laboratório local](SEMANTIC_LAB.md) desta versão usa exemplos sintéticos, não relatos individuais de consumidores. Seus rótulos não mudam os números operacionais.
 
-As regras explicáveis classificam 47,57% dos registros como `Credit reporting accuracy`, 34,82% como `Other service issues` e 10,44% como `Identity & fraud`. São grupos de triagem por palavras-chave, não tópicos estatísticos, fatos comprovados ou achados regulatórios. A regra usa o relato quando disponível e o problema estruturado quando não há relato; portanto, diferenças de cobertura textual podem alterar o mix de tópicos.
+As regras explicáveis classificam 47,57% dos registros como `Credit reporting accuracy`, 34,82% como `Other service issues` e 10,44% como `Identity & fraud`. São grupos de triagem por palavras-chave, não tópicos estatísticos, fatos comprovados ou achados regulatórios. A regra histórica usava o relato quando disponível e o problema estruturado quando não havia relato. Assim, até um registro sem narrativa pode ter tópico: participação por tópico e cobertura de relatos têm numeradores diferentes.
 
 ## Comparação entre empresas
 
@@ -35,4 +39,4 @@ Comparações só são válidas dentro do mesmo produto, período e corte mínim
 
 ## Limitações
 
-A extração cobre apenas sete dias e inclui feriado e fim de semana, insuficiente para sazonalidade, tendência, controle estatístico ou detecção robusta de mudança. O banco do CFPB não é uma amostra estatisticamente representativa. Reclamações são alegações de consumidores, e relatos publicados passam pelo processo de privacidade do CFPB. O painel sustenta triagem operacional; não sustenta causalidade, prevalência ou ranking geral de qualidade.
+A extração cobre apenas sete dias e inclui feriado e fim de semana, insuficiente para sazonalidade, tendência, controle estatístico ou detecção robusta de mudança. O banco do CFPB não é uma amostra estatisticamente representativa. Uma reclamação registra a experiência relatada pelo consumidor; a inclusão na base não comprova a alegação. O painel sustenta triagem operacional; não sustenta causalidade, prevalência ou ranking geral de qualidade.

@@ -1,4 +1,4 @@
-"""Create a reproducible public CFPB laboratory sample; never modify the source CSV."""
+"""Reconcile an archived CFPB sample into ignored local staging; never publish or modify the source CSV."""
 from __future__ import annotations
 
 import argparse
@@ -65,6 +65,9 @@ if __name__ == '__main__':
     parser.add_argument('--source', type=Path, required=True)
     args = parser.parse_args()
     result = build_sample(args.source)
-    target = ROOT / 'public/data/narrative-lab.json'
+    target = ROOT / '.tmp/private-narrative-reconciliation.json'
+    target.parent.mkdir(exist_ok=True)
+    if target.exists():
+        raise SystemExit('Local reconciliation file exists; refuse to overwrite it')
     target.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print(json.dumps(result['meta'], indent=2))
+    print(f'Wrote {len(result["rows"])} historical records to local ignored staging (not a public build input).')
