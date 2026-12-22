@@ -5,6 +5,7 @@
 | Complaint grain, a response indicator, a dashboard extract, or keyword coverage | [Complaint pipeline](pipeline/CONTEXT.md) |
 | Browser filters, historical comparisons, navigation, or a translated chart | [Operational dashboard](src/CONTEXT.md) |
 | Local narrative inference, uncertainty, review, undo, or export | [Semantic laboratory](src/semantic/CONTEXT.md) |
+| Runtime, deployment boundary, on-device performance or safe release | [Architecture and checks](docs/ARCHITECTURE.md) |
 | How these fit together | [System map](CONTEXT.md) |
 | Running the demo | [README](README.md) · [Português](README.pt-BR.md) |
 

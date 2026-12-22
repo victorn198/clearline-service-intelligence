@@ -1,0 +1,19 @@
+{
+  "kind": "reviewed_legacy_migration",
+  "source_commit": "4068649bc511238b718398078e59584ac4ae4aff",
+  "input_sha256": {
+    "mart_complaints.parquet": "3588b661dad8d04771a6c1c22cb8610f58fab2ba9cce227a04d2214ae6b197ad"
+  },
+  "snapshot_date": "2026-09-15",
+  "attribution": "Archived project snapshot attributed to the CFPB Consumer Complaint Database",
+  "upstream_raw_reverified": false,
+  "method": "Exact published company-response category; retained all complaint keys, dates, other flags and dimensions. No new upstream fetch. Operational output contains no narrative text.",
+  "output_sha256": {
+    "mart_complaints.parquet": "eac0be954dc897d36b5691d8247100443e296977e5166c91ca61ed66c8500b27",
+    "mart_response_performance.parquet": "4df5900172bf122406fc6a61805bfa513577559f393897d4481bf9ada4f04f8b",
+    "dashboard.json": "47bcfae90bca91ce957276624b3eb8b71c4cce0a62ded92262f4b0d9d2b3a3b6",
+    "topic_audit.json": "bec0799b6d2f531797069617a3fcba155d6e41a411cc7796f4165cc0f4b920d3"
+  },
+  "complaint_rows": 74076,
+  "response_groups": 103
+}

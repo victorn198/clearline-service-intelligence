@@ -1,9 +1,10 @@
 {
   "meta": {
-    "source": "CFPB Consumer Complaint Database · CC0",
+    "source": "Archived project snapshot attributed to the CFPB Consumer Complaint Database",
     "period": "2025-01-01 — 2025-01-07",
     "builtAt": "2026-09-15",
     "rows": 74076,
+    "provenance": "snapshot_provenance.json",
     "limitations": {
       "en": "Complaint volume is not a rate and cannot measure company quality without customer or transaction exposure. Published narratives are consumer accounts scrubbed by CFPB.",
       "pt": "Volume de reclamações não é taxa e não mede qualidade sem exposição de clientes ou transações. Relatos publicados são versões dos consumidores tratadas pelo CFPB."
@@ -24,56 +25,910 @@
       "Vehicle loan or lease"
     ],
     "devices": [
-      "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
-      "Experian Information Solutions Inc.",
-      "EQUIFAX, INC.",
-      "CAPITAL ONE FINANCIAL CORPORATION",
-      "Resurgent Capital Services L.P.",
-      "JPMORGAN CHASE & CO.",
-      "CITIBANK, N.A.",
-      "WELLS FARGO & COMPANY",
-      "BANK OF AMERICA, NATIONAL ASSOCIATION",
-      "CBC Companies, Inc.",
-      "CL Holdings LLC",
-      "Portfolio Recovery Associates, LLC",
-      "MOHELA",
-      "ENCORE CAPITAL GROUP INC.",
-      "AMERICAN EXPRESS COMPANY",
-      "SYNCHRONY FINANCIAL",
-      "LEXISNEXIS",
-      "NAVY FEDERAL CREDIT UNION",
-      "John C. Heath, Attorney at Law, PLLC",
-      "DISCOVER BANK",
-      "Bread Financial Holdings, Inc.",
-      "CCS Financial Services, Inc.",
-      "TRUIST FINANCIAL CORPORATION",
-      "Early Warning Services, LLC",
-      "U.S. BANCORP",
-      "TD BANK US HOLDING COMPANY",
-      "I.C. System, Inc.",
-      "TRANSWORLD SYSTEMS INC",
-      "National Credit Systems,Inc.",
-      "Fidelity National Information Services, Inc. (FNIS)",
-      "Block, Inc.",
-      "SANTANDER HOLDINGS USA, INC.",
+      "1st Franklin Financial Corporation",
+      "21ST MORTGAGE CORP.",
+      "2288984 Ontario Inc.",
+      "3G+1, Inc. dba California Auto Finance",
+      "4M Collections, LLC",
+      "90 Day Credit Experts",
+      "950 Credit Inc",
+      "A&D Mortgage LLC",
+      "A+ Loans, Inc.",
+      "A-L FINANCIAL CORP",
+      "A.R.M. Solutions, Inc.",
+      "AAA Auto Title Loans, LLC",
+      "ACIMA CREDIT, LLC",
+      "ADIR INTERNATIONAL LLC",
+      "ADP Inc.",
+      "AES/PHEAA",
+      "AFNI INC.",
+      "ALLIANT CREDIT UNION",
+      "ALLSTATE LENDING GROUP, INC",
       "ALLY FINANCIAL INC.",
-      "GOLDMAN SACHS BANK USA",
-      "Paypal Holdings, Inc",
+      "ALPHA MIDCO INC",
+      "AMCOL Systems, Inc.",
+      "AMERICA FIRST FEDERAL CREDIT UNION",
+      "AMERICAN EXPRESS COMPANY",
+      "AMERICAN HONDA FINANCE CORP",
+      "AMERISAVE MORTGAGE CORPORATION",
+      "AR Resources, Inc.",
+      "ARC Management Group, LLC",
+      "ARS National Services, Inc.",
+      "ARVEST BANK GROUP, INC.",
+      "ASSOCIATED BANC-CORP",
+      "ATG Credit, LLC",
+      "ATLANTIC BAY MORTGAGE GROUP LLC",
+      "AUDIT SYSTEMS,INC",
+      "AUSSRQ Holdings, LLC",
+      "AXOS FINANCIAL, INC.",
+      "Aargon Agency, Inc.",
+      "Abbott Osborn Jacobs PLC",
+      "Ability Recovery Services, LLC",
+      "Abra",
+      "Abrahamsen Gindin LLC",
+      "Absolute Resolutions Corp.",
+      "Accelerated Portfolio, Inc.",
+      "Accelerated Receivables Solutions",
+      "Account Recovery Specialists, Inc.",
+      "Account Resolution Corporation",
+      "Accscient, LLC",
+      "Activehours",
+      "Adela, Inc",
+      "Admin Recovery, LLC",
+      "Advance America, Cash Advance Centers, Inc.",
+      "Advance Bureau of Collections",
+      "Advanced Collection Bureau, Inc.",
+      "Advanced Resolution Services Inc.",
+      "Advantage Auto Sales, Inc.",
+      "Advantage Credit, Inc.",
       "Affirm Holdings, Inc",
-      "Shellpoint Partners, LLC",
-      "Kriya Capital, LLC",
-      "Chime Financial Inc",
+      "Albert Corporation",
+      "Aldous & Associates, PLLC",
+      "All Debt Solutions Inc. dba: 1st Class Agency",
+      "All State Credit Bureau, Inc.",
+      "Alliance CAS, LLC",
+      "Alliance Collection Agencies, Inc.",
+      "Alliant Capital Management LLC",
+      "Allied Consulting Services LLC",
+      "Alorica Inc.",
+      "Alpine Credit, Inc",
+      "AmeriCollect",
+      "AmeriHome Mortgage Company, LLC",
+      "American Collections Enterprise, Inc.",
+      "American Coradius International LLC",
+      "American Credit Acceptance, LLC",
+      "American First Finance, Inc.",
+      "American Heritage Lending, LLC",
+      "American Lending Finance",
+      "American Recovery Service Incorporated",
+      "Americas Car-Mart, Inc.",
+      "Americor Funding, LLC",
+      "Amscot Corporation",
+      "Amsher Collection Services, Inc.",
+      "Apelles, LLC",
+      "Apothaker & Associates, PC",
+      "Applied Data Finance, LLC",
+      "Aqua Finance, Inc.",
+      "Arbor Professional Solutions, Inc.",
+      "Arco Collection Services LLC",
+      "Arivo Acceptance, LLC",
+      "Army and Air Force Exchange Service",
+      "Ascendium Education Group",
+      "Aspen National Financial, Inc.",
+      "Aspen Yo LLC",
+      "Asset Recovery Bureau LLC",
+      "Asset Recovery Solutions, LLC",
+      "Associated Credit Services, Inc.",
+      "Atlantic Discount Corporation dba Atlantic Financial Services",
+      "Atlantic Recovery Solutions LLC",
+      "Atlantic Union Bankshares, Inc.",
+      "Atlanticus Services Corporation",
+      "Atlas Credit Company, Inc.",
+      "Atlas Exploration, Inc.",
+      "Auto Loan Inc.",
+      "Auto Now Financial Services, Inc., Phoenix, AZ Branch",
+      "AutoStar Finance, Inc - D/B/A Atlanta AutoStar",
+      "Automotive Financial Services",
+      "Ava Finance, Inc",
+      "Avant Holding Company, Inc.",
+      "Avid Acceptance, LLC",
+      "Axela Technologies, Inc",
+      "Axiom Acquisition Ventures, LLC",
+      "B9, Inc.",
+      "BALANCED HEALTHCARE RECEIVABLES, LLC",
+      "BAM Management US Holdings Inc.",
+      "BANCO POPULAR DE PUERTO RICO",
+      "BANK OF AMERICA, NATIONAL ASSOCIATION",
+      "BANK OF NEW YORK MELLON CORPORATION, THE",
+      "BANKERS HEALTHCARE GROUP LLC",
       "BARCLAYS BANK DELAWARE",
-      "CREDIT ACCEPTANCE CORPORATION",
-      "OneMain Finance Corporation",
-      "Westlake Services, LLC",
-      "Servicer under contract with Federal Student Aid",
+      "BCG Equities, LLC",
+      "BLINCLOANS, INC.",
+      "BMO BANK NATIONAL ASSOCIATION",
+      "BMW Financial Services NA, LLC",
+      "BOEING EMPLOYEES' CREDIT UNION",
+      "BROKER SOLUTIONS, INC.",
+      "BSI Financial Holdings, Inc.",
+      "BTH Management",
+      "BYS, LLC. d/b/a Boost Your Score",
+      "Bank of China USA",
+      "Barrett Asset Recovery Services, LLC.",
+      "Barrett Financial Group, L.L.C.",
+      "Bayside Recovery Services, Inc.",
+      "Bell Global Services LLC",
+      "Bepensa Capital, Inc.",
+      "BetterNOI, LLC",
+      "Betterment LLC",
+      "Big City Finance, LLLP",
+      "Big Picture Loans, LLC",
+      "Bilt Technologies, Inc.",
+      "Bitstamp USA, Inc.",
+      "Blackhawk Network Holdings Inc.",
+      "Blitt and Gaines, P.C.",
+      "Block, Inc.",
+      "Blockchain.com, Inc.",
+      "BlueChip Financial",
+      "Bonneville Billing and Collections",
+      "Bounce AI, Inc.",
+      "Branch Messenger, Inc.",
+      "Braviant Holdings, LLC",
+      "Bread Financial Holdings, Inc.",
+      "Bridge IT, Inc.",
+      "Bridgecrest Acceptance Corporation",
+      "Bright Capital Inc",
+      "Brightwater Capital, LLC",
+      "Bull City Financial Solutions, Inc",
+      "Burke Moore Law Group, LLP",
+      "Bursey & Associates, P.C.",
+      "Butler and Associates, PA",
+      "Byrider Franchising, LLC",
+      "C/C Financial",
+      "CADENCE BANK",
       "CAINE & WEINER COMPANY, INC.",
+      "CAPITAL ONE FINANCIAL CORPORATION",
+      "CARCO Group, Inc.",
+      "CARD Corporation",
+      "CARDINAL FINANCIAL COMPANY, LIMITED PARTNERSHIP",
+      "CARRINGTON MORTGAGE SERVICES, LLC",
+      "CARS Acquisition, LLC",
+      "CARVANT FINANCIAL LLC",
+      "CAVALRY INVESTMENTS, LLC",
+      "CBC Companies, Inc.",
+      "CCF Intermediate Holdings LLC",
+      "CCM Finance LLC",
+      "CCS Financial Services, Inc.",
+      "CENTRAL BANCOMPANY, INC",
+      "CHARLES SCHWAB CORPORATION, THE",
+      "CHERRY TECHNOLOGIES INC.",
+      "CIBC BANCORP USA INC.",
+      "CIG FINANCIAL LLC",
+      "CITIBANK, N.A.",
+      "CITIZENS FINANCIAL GROUP, INC.",
+      "CITY NATIONAL BANK",
+      "CL Holdings LLC",
+      "CLGF Holdco 1, LLC",
+      "CMG Financial Services, Inc.",
+      "CMRE Financial Services, Inc.",
+      "CNG FINANCIAL CORPORATION",
+      "CNG HOLDINGS INC",
+      "COAST PROFESSIONAL, INC.",
+      "COLLECTECH DIVERSIFIED, INC.",
+      "COLLECTIONS USA, INC.",
+      "COLUMBIA BANKING SYSTEM, INC.",
+      "COMMERCIAL SERVICES GROUP, INC.",
+      "COMMUNITY FINANCIAL SYSTEM, INC.",
+      "CONTRACT CALLERS INC",
+      "CONTRACT RESOLVE GROUP LLC",
+      "COOLEY ENTERPRISES INC",
+      "CORELOGIC INC",
+      "CREDIT ACCEPTANCE CORPORATION",
+      "CREDIT CONCEPTS, INC.",
+      "CULLEN/FROST BANKERS, INC.",
+      "Capio Partners, LLC",
+      "Capital Accounts, LLC",
+      "CapitalJ Inc. dba Juno",
+      "Capstone Credit & Collection, LLC.",
+      "CarMax, Inc.",
+      "Carmichael & Frost LLC",
+      "Carter-Young, Inc.",
+      "Carvana Group, LLC",
+      "Cascade CISS Holdings, LLC",
+      "Cascade Capital, LLC",
+      "CashRepublic Holdings, Inc.",
+      "Castle Credit Co Holdings, LLC, Chicago, IL Branch",
+      "Cedars Business Services, LLC",
+      "Celsius US Holding LLC",
+      "Central Collection Corporation",
+      "Central Portfolio Control Inc.",
+      "Centron Services",
+      "Checkr, Inc",
+      "Chime Financial Inc",
+      "Chime Inc.",
+      "Chrysalis Holdings LLC",
+      "City First Mortgage Corp",
+      "Clark County Collection Service",
+      "Click n' Close, Inc.",
+      "Client Services, Inc.",
+      "Cliff Lending Inc. d/b/a Advance Loan Solutions",
+      "Climb Credit Inc.",
+      "Coast to Coast Financial Solutions, Inc.",
+      "Coinbase, Inc.",
+      "Collection Bureau of America Ltd.",
+      "Collection Bureau of the Hudson Valley, Inc.",
+      "Collection Management Holdings, LLC",
+      "Collins Asset Group, LLC",
+      "Colony Brands, Inc.",
+      "Comerica",
+      "Commerce Home Mortgage, Inc",
+      "Commercial Acceptance Company",
+      "Commercial Trade, Inc.",
+      "Community Loan Servicing, LLC (formerly known as Bayview Loan Servicing, LLC)",
+      "Compass Recovery Group, LLC",
+      "Complete Credit Solutions, Inc.",
+      "Concord Servicing Corporation",
+      "Conduent Incorporated",
+      "Consolidated Recovery Group, LLC",
+      "Consumer Adjustment Company Incorporated",
+      "Consumer Portfolio Services, Inc.",
+      "Contemporary Information Corp",
+      "Continental Finance Company, LLC",
+      "Continental Services Group, Inc. d/b/a ConServe",
+      "Convergent Resources, Inc.",
+      "Cordoba Legal Group, PLLC.",
+      "Credit Bureau Services Association",
+      "Credit Bureau Services Inc.",
+      "Credit Bureau of the South, Inc.",
+      "Credit Card Acquisitions Group",
+      "Credit Center, LLC",
+      "Credit Central Holdings, LLC",
+      "Credit Control, LLC",
+      "Credit Corp Solutions Inc.",
+      "Credit Fresh Holdings Inc",
+      "Credit International Corporation",
+      "Credit Karma, LLC",
+      "Credit Management Services, Inc.",
+      "Credit Sage LLC",
+      "Credit Service Company, INC",
+      "Credit Service International Corp",
+      "Credit Systems International, Inc.",
+      "CreditNinja Lending, LLC",
+      "Creditors Bureau Associates",
+      "Creditors Specialty Northwest, Inc.",
+      "CrossCountry Mortgage LLC",
+      "Crown Asset Management, LLC, Duluth, GA Branch",
+      "Currencies Direct Inc.",
+      "D.S. Erickson & Associates, PLLC",
+      "DEBT 0, INC",
+      "DFC Global Corp.",
+      "DISCOVER BANK",
+      "DLC, LLC",
+      "DMB Financial, LLC",
+      "DOLLAR MUTUAL BANCORP",
+      "DSR HOLDINGS GROUP, LLC",
+      "Data Mortgage Inc.",
+      "Data Search NY, Inc.",
+      "Dave Operating, LLC",
+      "Dean Morris, L.L.P.",
+      "Deatrick & Spies PSC",
+      "Debt Collectors International, Inc.",
+      "Debt Freedom Attorneys",
+      "Debt Recovery Solutions, LLC",
+      "Deinde Online Services, LLC",
+      "Designed Receivable Solutions, Inc.",
+      "DigniFi",
+      "Diverse Funding Associates LLC",
+      "Diversified Adjustment Service, Inc.",
+      "Dovenmuehle Mortgage, Inc.",
+      "DriveTime",
+      "Driveway Finance Corporation",
+      "Duvera Billing Services, LLC",
+      "Dynamic Collectors, Incorporated",
+      "ECMC GROUP, INC.",
+      "ECredable",
+      "EDvantage LLC",
+      "EGL US, LLC",
+      "ENCORE CAPITAL GROUP INC.",
+      "ENOVA INTERNATIONAL, INC.",
+      "EOS Holdings, Inc.",
+      "EQUIFAX, INC.",
+      "EQUITY LOANS LLC",
+      "EVERBANK, NATIONAL ASSOCIATION",
+      "Eagle Financial Services, Inc.",
+      "Early Warning Services, LLC",
+      "Eastern Account Systems of Connecticut, Inc.",
+      "Eastern Revenue, Inc.",
+      "Easy Finance, LLC",
+      "EdFinancial Services",
+      "Elevate Recoveries, LLC",
+      "Embassy Loans",
+      "Entrata Inc.",
+      "Esusu, Inc.",
+      "Evergreen Financial Services Inc.",
+      "Exeter Finance, LLC.",
+      "Experian Information Solutions Inc.",
+      "Expert Credit Sweeps",
+      "Express Collections, Inc.",
+      "F.H. Cann & Associates, Inc.",
+      "FAIR COLLECTIONS & OUTSOURCING, INC.",
+      "FC HoldCo LLC",
+      "FCC Finance, LLC",
+      "FEDChex Recovery, LLC",
+      "FIFTH THIRD FINANCIAL CORPORATION",
+      "FIRST ADVANTAGE CORPORATION",
+      "FIRST CITIZENS BANCSHARES, INC.",
+      "FIRST HAWAIIAN, INC.",
+      "FIRST HORIZON BANK",
+      "FIRST NATIONAL BANK OF OMAHA",
+      "FIRST NATIONAL BANK OF PENNSYLVANIA",
+      "FIRST PORTFOLIO SERVICING INC",
+      "FIRST TECHNOLOGY FEDERAL CREDIT UNION",
+      "FIRSTBANK PUERTO RICO",
+      "FISERV FINXACT CORE",
+      "FMA Alliance, Ltd.",
+      "FORD MOTOR CREDIT CO.",
+      "FREEDOM FINANCIAL NETWORK",
+      "FULTON FINANCIAL CORPORATION",
+      "FactorTrust, Inc.",
+      "Fay Servicing, LLC",
+      "Fidelity National Information Services, Inc. (FNIS)",
+      "Fidelity Properties Inc.",
+      "Fig Tech Inc.",
+      "FinCo Services Inc DBA Current",
+      "Financial Accounts Service Team Inc.",
+      "Financial Assistance Inc",
+      "Financial Business and Consumer Solutions.",
+      "Financial Management Solutions, LLC",
+      "Financial Recovery Services, Inc.",
+      "First Advantage LNS Inc.",
+      "First Credit Services Inc.",
+      "First Financial Resources, Inc.",
+      "First Help Financial, LLC",
+      "First National Collection Bureau, Inc.",
+      "First Technology Federal Credit Union",
+      "FirstPoint Collection Resources",
+      "Firstsource Business Process Services, LLC",
+      "Fleet Financial, Inc.",
+      "FlexShopper, Inc",
+      "Forest Recovery Services LLC",
+      "Foris DAX, Inc.",
+      "Francy Law Firm, P.C.",
+      "Freedom Mortgage Company",
+      "Friendly Finance Corporation",
+      "Fuel Capital Group",
+      "Full Circle Financial Services, LLC",
+      "GB Collects, LLC",
+      "GCFS, INC.",
+      "GFS II, LLC",
+      "GLA Collection Company, Inc.",
+      "GLOBAL CLIENT SOLUTIONS, LLC",
+      "GLOBAL CREDIT UNION",
+      "GLOBAL SOLUTION BIZ LLC.",
+      "GOLDEN 1 CREDIT UNION, THE",
+      "GOLDMAN SACHS BANK USA",
+      "GREENSKY OPERATIONS, LLC",
+      "GUARANTEED RATE INC.",
+      "GVA Holdings, LLC",
+      "Galaxy Capital Acquisitions, LLC",
+      "Gatestone & Co. International Inc.",
+      "General Collection Co.",
+      "General Motors Financial Company, Inc.",
+      "Georgia Student Finance Authority",
+      "Glass Mountain Capital, LLC",
+      "Glasser and Glasser, PLC",
+      "Global Lending Services LLC",
+      "Goal Structured Solutions, LLC",
+      "Google Compare Credit Cards Inc.",
+      "Grant & Weber",
+      "Gravamen Asset Management Group LLC",
+      "Great American Finance Co",
+      "Great Marten Holdings, Inc.",
+      "GreenPath, Inc.",
+      "Groundfloor Finance Inc.",
+      "Grow Credit Inc",
+      "Guild Holdings Company",
+      "Gurstel Law Firm, P.C.",
+      "HCFS Healthcare Financial Services of TeamHealth",
+      "HEARTLAND PAYMENT SYSTEMS INC",
+      "HOVG, LLC",
+      "HSBC NORTH AMERICA HOLDINGS INC.",
+      "HUNTINGTON NATIONAL BANK, THE",
+      "HW Holding, Inc",
+      "HYUNDAI CAPITAL AMERICA",
+      "Halsted Financial Services, LLC.",
+      "Happy Money, Inc.",
+      "Harris & Harris, Ltd.",
+      "HarrisLoftus, PLLC",
+      "Harvard Collections, LLC",
+      "Hatfield, Inc.",
+      "Hauge Associates, Inc.",
+      "Hawk Inc",
+      "Hayt Hayt & Landau, P.L. (FL)",
+      "Healthcare Finance Direct LLC.",
+      "Helvey & Associates, Inc., Warsaw, IN Branch",
+      "Herbert P. Sears Co., Inc.",
+      "HireRight Solutions, Inc.",
+      "Hollis Cobb Associates",
+      "Holloway Credit Solutions",
+      "Hunt & Henriques",
+      "I.C. System, Inc.",
+      "ID Analytics, Inc.",
+      "INDEPENDENT BANK GROUP, INC.",
+      "IQOR US INC",
+      "Idaho Housing And Finance Association",
+      "InDebted Corporation",
+      "Incomm Holdings Inc.",
+      "Indie Technology DBA Found",
+      "Ingo Money, Inc.",
+      "InvestiNet LLC",
+      "Investment Retrievers, Inc.",
+      "Io, Inc.",
+      "J J Marshall & Associates, Inc",
+      "JDJ Investments, INC.",
+      "JPMORGAN CHASE & CO.",
+      "January Technologies, Inc",
+      "Javitch, Block & Rathbone LLC",
+      "Jim Bottin Enterprises, Inc",
+      "John C. Heath, Attorney at Law, PLLC",
+      "Johnson Mark LLC",
+      "Jon Barry and Associates, Inc.",
+      "Jonathan Neil & Associates, Inc",
+      "Judgment Acquisitions Unlimited Inc",
+      "K STREET FINANCE, INC.",
+      "KBR INC DBA RASH CURTIS & ASSOCIATES",
+      "KEYCORP",
+      "KLS Financial Services, Inc",
+      "Kansas Counselors, Inc.",
+      "Karwaala Inc",
+      "Kelsting Group, Inc.",
+      "Kentucky Housing Corporation",
+      "Key 2 Recovery, Inc.",
+      "Kikoff Inc.",
+      "Kimball, Tirey & St. John LLP",
+      "King of Credit Financial, Inc",
+      "Kingston Data & Credit International Inc.",
+      "Kinum, Inc., Indianapolis, IN Branch",
+      "Klarna AB",
+      "Klover Holdings, Inc.",
+      "Knight Adjustment Bureau",
+      "Kora Financial",
+      "Kovo",
+      "Kratochvil Law, P.C.",
+      "Kriya Capital, LLC",
+      "L.B.Gray LLC A Debt Collection Agency",
+      "LAKE MICHIGAN CREDIT UNION",
+      "LAKEVIEW LOAN SERVICING, LLC",
+      "LAND HOME FINANCIAL SERVICES",
+      "LCI Acquisition Inc.",
+      "LD Holdings Group, LLC",
+      "LDF Holdings, LLC",
+      "LEXISNEXIS",
+      "LJ Ross Associates",
+      "LOAN SIMPLE INC.",
+      "LOBEL FINANCIAL CORPORATION",
+      "Lamont, Hanley & Associates, Inc.",
+      "Landmark Collection Services Inc.",
+      "Larry H. Miller Group of Companies",
+      "Law Office of Michael J. Scott, PC",
+      "Law Offices of Hayt, Hayt & Landau, LLC",
+      "Law Offices of Timothy M. Sullivan",
+      "Leaders Financial Company",
+      "Leafy Financial, LLC",
+      "Lendbuzz Inc.",
+      "Lending Base Inc.",
+      "Lending Tower LLC",
+      "LendingPoint Holdings LLC",
+      "LendingUSA",
+      "Lendmark Financial Services",
+      "Levy & Associates, LLC",
+      "Lincoln Financial Services",
+      "Linebarger Goggan Blair & Sampson LLP",
+      "Lloyd & McDaniel, PLC",
+      "Loan South Finance & Tax Service of Troy, LLC",
+      "LoanCare, LLC",
+      "Lockhart, Morris & Montgomery Inc.",
+      "Longbridge Financial, LLC",
+      "Loqbox US Inc",
+      "Lotane & Associates, P.A.",
+      "Love, Beal & Nixon, P.C.",
+      "Lyons, Doughty & Veldhuis, PC",
+      "M & S FUNDING, INC.",
+      "M&T BANK CORPORATION",
+      "MARINER FINANCE, LLC",
+      "MCMC Auto LTD",
+      "MECHANICS BANK",
+      "MERCANTILE ADJUSTMENT BUREAU, LLC",
+      "MIB Group, Inc.",
+      "MIDFIRST BANK",
+      "MINISTRY BRANDS, LLC",
+      "MOHELA",
+      "MORGAN STANLEY & CO. LLC",
+      "MORTGAGE SOLUTIONS OF COLORADO",
+      "MOUNTAIN AMERICA FEDERAL CREDIT UNION",
+      "MPOWER Financing, Public Benefit Corporation",
+      "MRS BPO, LLC",
+      "Makes Cents, Inc. dba Advance.Cash",
+      "Malen & Associates, p.c.",
+      "Marlette Funding, LLC",
+      "Maximus Federal Services, Inc.",
+      "McNeil & Meyers Asset Management Group, LLC",
+      "Media Collections, Inc",
+      "Medical Data Systems, Inc.",
+      "Medical-Commercial Audit Inc",
+      "Mercedes Benz Financial Services",
+      "Merchants & Medical Adjustment Bureau, Inc. dba Credit Bureau Associates",
+      "Merchants Acceptance Corp",
+      "Merchants Adjustment Service, Inc.",
+      "Merchants and Medical Credit Corporation, Inc.",
+      "Mercury Financial Intermediate LLC",
+      "Mercury Technologies, Inc.",
+      "Meridian Financial Services, Inc.",
+      "Messerli & Kramer P.A.",
+      "Meta Payments Inc.",
+      "Michel Law, LLC d/b/a Level One Law",
+      "MicroBilt / PRBC (formerly CL Verify)",
+      "Mid-Atlantic Finance Co., Inc.",
+      "Mid-South Adjustment Co., Inc.",
+      "Midwest Acceptance Corp.",
+      "Midwest Fidelity Services, LLC",
+      "Millco Management",
+      "Miller Investment Group, Inc DBA AutoNow",
+      "Milliman, Inc.",
+      "Minto Financial dba Minto Money",
+      "Mirand Response Systems, Inc.",
+      "Mnet Financial Inc",
+      "Mobiloans, LLC",
+      "Momnt Technologies, Inc.",
+      "MoneyLion Inc.",
+      "Monterey Financial Services LLC",
+      "Moore Legal Group, LLC",
+      "Mortgage Research Center, LLC",
+      "Mountain Land Collections, Inc.",
+      "Movement Mortgage LLC",
+      "Mr. Cooper Group Inc.",
+      "Mutual Management Services LLC",
+      "N.A.R., Inc.",
+      "NATIONAL DEBT RELIEF LLC",
+      "NAVY FEDERAL CREDIT UNION",
+      "NCB Management Services Inc.",
+      "NCP Holdings, L.P.",
+      "NCSPLUS INCORPORATED",
+      "NEU Money, Inc.",
+      "NEW YORK COMMUNITY BANCORP INC",
+      "NISSAN MOTOR ACCEPTANCE COMPANY LLC",
+      "NPG Associates, Inc.",
+      "NRA Group, LLC",
+      "National Account Systems of Omaha, LLC",
+      "National Business Factors",
+      "National Collection Systems, Inc.",
+      "National Commercial Services, Inc",
+      "National Consumer Telecom & Utilities Exchange, Inc.",
       "National Credit Adjusters, LLC",
+      "National Credit Systems,Inc.",
+      "National Enterprise Systems, Inc.",
+      "National Finance Company, Inc.",
+      "Nationwide Capital Services, LLC",
+      "Nationwide Credit & Collection, Inc.",
+      "Nationwide Mortgage Bankers, Inc.",
+      "Nav Technologies, Inc.",
+      "Navient Solutions, LLC.",
+      "Neb-Tex of Dalhart LLC",
+      "Nelnet, Inc.",
+      "Net Pay Advance, Inc.",
+      "Netspend Corporation",
+      "Newport Intermediate Inc.",
+      "NexGen Proceed, LLC",
+      "North State Acceptance, LLC",
+      "Northstar Location Services, LLC",
+      "Northwest Collectors Inc.",
+      "Novo Platform Inc.",
+      "OCMBC, Inc",
+      "OFG BANCORP",
+      "OLIPHANT FINANCIAL, LLC",
+      "ONLINE Information Services, Inc.",
+      "OPORTUN FINANCIAL CORPORATION",
+      "OPTUM BANK, INC.",
+      "Ocwen Financial Corporation",
+      "Omni AR, LLC",
+      "OneMain Finance Corporation",
+      "Open Dealer Exchange, LLC",
+      "Opportunity Financial, LLC",
+      "Opportunity Fund",
+      "Optio Solutions, LLC",
+      "Orion Capital Solutions LLC",
+      "Overland Bond & Investment Corporation",
+      "P&B Capital Group, LLC",
+      "PASCO, Inc",
+      "PDQ Services, Inc.",
+      "PENNSYLVANIA HOUSING FINANCE AGENCY",
+      "PENNYMAC LOAN SERVICES, LLC.",
+      "PENTAGON FEDERAL CREDIT UNION",
+      "PERDUE BRANDON FIELDER COLLINS & MOTT LLP",
+      "PINNACLE CAPITAL MORTGAGE CORP",
+      "PLANET HOME LENDING, LLC",
+      "PLS GROUP, INC",
+      "PNC Bank N.A.",
+      "POM Recoveries, Inc.",
+      "PREFERRED CREDIT INC",
+      "PROFICIO FINANCIAL SERVICES, LLC",
+      "PROSPERITY BANCSHARES, INC.",
+      "PROVIDENT FINANCIAL SERVICES, INC.",
+      "Pacific Credit Exchange Corporation",
+      "Palm Beach Credit Adjustors, Inc",
+      "Paramount GR Holdings, LLC",
+      "Paramount Recovery Systems, L.P.",
+      "Park Hill Holdings",
+      "Patient Accounting Service Center",
+      "PatientFi, Inc.",
+      "Pavilion Payments US BuyerCo, LLC",
+      "Paxful Holdings, Inc.",
+      "Payactiv, Inc.",
+      "Paypal Holdings, Inc",
+      "Payward Ventures Inc. dba Kraken",
+      "Peer Advisors, LLC",
+      "Pendrick Capital Partners",
+      "Penn Credit Corporation",
+      "Phillips & Cohen Associates, Ltd.",
+      "Phoenix Financial Services LLC",
+      "PlusFour, Inc",
+      "Populus Financial Group, Inc. (F/K/A Ace Cash Express)",
+      "Porania, LLC",
+      "Porsche Financial Services, Inc.",
+      "Portfolio Recovery Associates, LLC",
+      "Possible Financial Inc",
+      "Pressler & Pressler, LLP",
+      "Prince Parker & Associates",
+      "ProCollect, Inc.",
+      "Professional Debt Mediation, Inc.",
+      "Professional Finance Company, Inc.",
+      "Professional Recovery Management",
+      "Progrexion Holdings, Inc.",
+      "Propel, Inc.",
+      "Property Receivables, Corp",
+      "Prosper Marketplace, Inc.",
+      "QC HOLDINGS INC",
+      "QUALITY ACCEPTANCE LLC",
+      "R.A.Rogers, Inc.",
+      "R.M. Galicia, Inc.",
+      "RAB, INC.",
+      "RANDOLPH-BROOKS FEDERAL CREDIT UNION",
+      "RAS LaVrar, LLC",
+      "RC Willey",
+      "REGIONS FINANCIAL CORPORATION",
+      "RFNA, LP",
+      "RGS Financial, Inc.",
+      "RICHLAND HOLDINGS, INC.",
+      "RICHLAND LOAN PROCESSING CENTER, LLC",
       "ROBINHOOD MARKETS INC.",
-      "Spring Oaks Capital, LLC",
+      "ROYAL UNITED MORTGAGE LLC",
+      "RS Clark and Associates, Inc.",
+      "RSI Enterprises, Inc.",
+      "RUOFF MORTGAGE",
+      "Radius Global Solutions LLC",
+      "Range View Management LLC",
+      "Ratchford Law Group, P.C.",
+      "Rausch Sturm LLP",
+      "Ray Klein, Inc.",
+      "Reach Financial LLC",
+      "Ready Capital Corporation",
+      "Real Time Group, Inc.",
+      "Receivable Collection Services, LLC",
+      "Receivable Management Group, Inc. (GA)",
+      "Receivable Recovery Services, LLC",
+      "Receivables Management Corporation",
+      "Receivables Management Partners, LLC",
+      "Receivables Outsourcing, Inc.",
+      "Red White and Blue Autos, Inc.",
+      "Regional Management Corporation",
+      "Reliant Capital Solutions, LLC",
+      "Rent Recovery Solutions",
+      "RentDebt Automated Collections, LLC",
+      "ResidentCollect, Inc.",
+      "Resurgence Legal Group, PC",
+      "Resurgent Capital Services L.P.",
+      "Revco Management, LLC",
+      "Revol Collections Ltd",
+      "Revolut Technologies Inc.",
+      "Ria Envia, LLC",
+      "Ricart Financial Services",
+      "Roadrunner Account Services, LLC",
+      "Robinson Economic Development Corporation",
+      "Roc Capital Holdings LLC",
+      "RockLoans Holdings LLC",
+      "Rocket Mortgage, LLC",
+      "Rodenburg LLP",
+      "Rosebud Economic Development Corporation",
+      "Round Up Ventures, L.P.",
+      "RoundPoint Mortgage Servicing LLC",
+      "Rowland Avenue Management, Inc. A/KA Columbia Debt Recovery, LLC d/b/a Genesis",
+      "Rozlin Financial Group, Inc.",
+      "Rubin & Rothman, LLC",
+      "S&S Physician Services, Inc.",
+      "SACOR FINANCIAL, INC",
+      "SANDY SPRING BANCORP, INC.",
+      "SANTANDER HOLDINGS USA, INC.",
+      "SCA Collections, Inc.",
+      "SCHOOLSFIRST FEDERAL CREDIT UNION",
+      "SECURITY FINANCE CORP",
+      "SECURITY SERVICE FEDERAL CREDIT UNION",
+      "SELECT PORTFOLIO SERVICING, INC.",
+      "SERVICEMAC, LLC",
+      "SF VAGO, LLC",
+      "SG and Associates",
+      "SHABANA MOTORS",
+      "SIMM Associates, Inc.",
+      "SLM CORPORATION",
+      "SN SERVICING CORPORATION",
+      "SOFI TECHNOLOGIES, INC.",
+      "SOP Pioneer Partners LP",
+      "SOUTHSTATE BANK CORPORATION",
+      "STATE EMPLOYEES CREDIT UNION",
+      "STELLAR BANCORP INC.",
+      "SUN LOAN COMPANY INC.",
+      "SUN WEST MORTGAGE COMPANY, INC.",
+      "SUNCOAST CREDIT UNION",
+      "SUNRISE CREDIT SERVICES, INC",
+      "SYNCHRONY FINANCIAL",
+      "Sarma",
+      "Scheer, Green & Burke L.P.A.",
+      "Schrier, Tolin and Wagman, LLC",
+      "Seattle Service Bureau, Inc",
+      "Security Credit Services, LLC",
+      "Selene Holdings LLC",
       "Self Financial Inc.",
-      "Nelnet, Inc."
+      "Selip & Stylianou, LLP",
+      "Sentry Credit, Inc.",
+      "Sentry Recovery and Collections, Inc.",
+      "Sequium Asset Solutions, LLC",
+      "Sequoia Financial Services",
+      "Servicer under contract with Federal Student Aid",
+      "Servicing Solutions, LLC",
+      "Sezzle Inc.",
+      "Shellpoint Partners, LLC",
+      "Shepherd Outsourcing, LLC",
+      "Shermeta Law Group, PLLC",
+      "Simon's Agency, Inc.",
+      "SinglePoint GI",
+      "Skopos Financial, LLC",
+      "Skrill USA, Inc.",
+      "SoLo Funds Inc.",
+      "Solar Mosaic LLC",
+      "Source Receivables Management LLC",
+      "Southern Credit Recovery, Inc.",
+      "Southern Management Systems Inc.",
+      "Southwest Credit Systems, L.P.",
+      "Southwest Recovery Services, Inc.",
+      "Sparrow Financial, Inc.",
+      "Spring Equity LLC",
+      "Spring Oaks Capital, LLC",
+      "Springboard CDFI",
+      "State Collection Service, Inc.",
+      "Statewide Credit Services Corp.",
+      "Steel River Systems, LLC",
+      "Stellantis Financial Services US Corp.",
+      "Stenger & Stenger, P.C",
+      "Sterling Infosystems Inc.",
+      "Stern & Stern. P.C.",
+      "Stewart Information Services",
+      "Stillman, P.C. d.b.a. Stillman Law Office",
+      "Strategic Alliances, Inc.",
+      "Strauss Factor Laing & Lyons",
+      "Sulphur Bank Rancheria Enterprises",
+      "Summit A*R, Inc.",
+      "Sunbit, Inc.",
+      "Sunlight Financial LLC",
+      "Superior Holdings, LLC",
+      "Synergetic Communication Inc",
+      "Synerprise Consulting Services, Inc.",
+      "Synovus Bank",
+      "T.S. Holdings",
+      "TAG Intermediate Holding Company, LLC",
+      "TAYLOR MORRISON HOME FUNDING, INC.",
+      "TD BANK US HOLDING COMPANY",
+      "TESORO FINANCIAL, LLC",
+      "TEXAS CAPITAL BANCSHARES, INC.",
+      "TFS FINANCIAL CORPORATION",
+      "TNT Financial, Inc.",
+      "TOYOTA MOTOR CREDIT CORPORATION",
+      "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+      "TRANSWORLD SYSTEMS INC",
+      "TRIAD FINANCIAL SERVICES, INC.",
+      "TRUIST FINANCIAL CORPORATION",
+      "TSC Accounts Receivable Solutions",
+      "TekCollect Inc.",
+      "Telerecovery Corporation",
+      "Tesla, Inc.",
+      "Texas Guaranteed",
+      "Thaxton Investment Corporation",
+      "The Aligned Company DBA Extra",
+      "The Best Service Co.,Inc",
+      "The Bureaus, Inc.",
+      "The CBE Group, Inc.",
+      "The Law Offices of Jennifer McCoy, PC",
+      "The Moore Law Group",
+      "The Outsource Group, Inc",
+      "The Phoenix Recovery Group",
+      "The Receivable Management Services LLC",
+      "The Stark Collection Agency, Inc.",
+      "The Thomas Agency, Inc.",
+      "Tilt Finance, Inc.",
+      "TomoCredit Inc.",
+      "Torres Credit Services, Inc.",
+      "Torriere Holdings INC",
+      "Total Card, Inc.",
+      "Tower Loan of Mississippi, Inc.",
+      "TradeStation Group, Inc.",
+      "TransferWise Ltd",
+      "Transform Credit Inc.",
+      "TriVerity, Inc.",
+      "Trident Asset Management, L.L.C.",
+      "Trott Law, P.C.",
+      "TrueAccord Corp.",
+      "Trusted Mortgage Capital Inc",
+      "Trustly, Inc.",
+      "U.S. Auto Credit Corporation",
+      "U.S. BANCORP",
+      "UHG, LLC",
+      "ULRS, Inc.",
+      "UNITED SERVICES AUTOMOBILE ASSOCIATION",
+      "UNIVERSAL ACCEPTANCE CORPORATION (NE)",
+      "UNIVERSAL ACCOUNTS LLC",
+      "UNIVERSAL COLLECTION SYSTEMS, INC",
+      "UPGRADE, INC.",
+      "USCB Corporation",
+      "USCB, Inc.",
+      "Uetsa Tsakits, Inc. d/b/a MaxLend",
+      "Unifin Inc.",
+      "Union Home Mortgage Corp",
+      "United Collection Bureau, Inc.",
+      "United PanAm Financial Corp.",
+      "United Revenue Corporation",
+      "United Shore Financial Services, LLC",
+      "Universal Account Servicing, LLC",
+      "Universal Envoy Corporation",
+      "Universal Fidelity LP",
+      "Uprova Credit, LLC",
+      "Upstart Holdings, Inc.",
+      "V and H Portfolio",
+      "VANDERBILT MORTGAGE & FINANCE, INC",
+      "VW Credit",
+      "VYSTAR CREDIT UNION",
+      "Valley Collection Service, LLC",
+      "Valor Intelligent Processing, LLC",
+      "Veem  Inc.",
+      "Velocity Portfolio Group",
+      "Verisk Analytics Inc",
+      "Village Capital & Investment LLC",
+      "Volvo Car Financial Services U.S., LLC",
+      "W&A Intermediate Co., LLC",
+      "WEBSTER BANK, NATIONAL ASSOCIATION",
+      "WELLS FARGO & COMPANY",
+      "WESTERN UNION COMPANY, THE",
+      "WLCC",
+      "WOOD FINANCE INC DBA PREMIER ACCEPTANCE",
+      "WSFS FINANCIAL CORPORATION",
+      "Waypoint Resource Group, LLC",
+      "Weber & Associates, Inc.",
+      "Weber & Olcese, PLC",
+      "Weltman, Weinberg & Reis Co., L.P.A.",
+      "Westcreek Financial",
+      "Westlake Services, LLC",
+      "Wheel City Motors East, Inc.",
+      "Williams & Fudge, Inc",
+      "Williams, Rush & Associates, LLC",
+      "Winklevoss Exchange LLC",
+      "Wolf River Development Company",
+      "World Acceptance Corporation",
+      "World Omni Financial Corp.",
+      "WorldRemit Corp.",
+      "Worth Finance Corporation",
+      "Yamaha Motor Finance Corporation USA",
+      "ZIONS BANCORPORATION",
+      "ZWICKER & ASSOCIATES",
+      "Zebit, Inc.",
+      "Zions Debt Holdings",
+      "Zip Co US Inc.",
+      "ZuntaFi Corp",
+      "eMoneyUSA Holdings, LLC"
     ],
     "countries": [
       "AE",
@@ -150,6 +1005,26 @@
         "en": "Which service issues require operational attention now?",
         "pt": "Quais problemas de atendimento exigem atenção operacional agora?"
       },
+      "trendTitle": {
+        "en": "Complaint intake",
+        "pt": "Entrada de reclamações"
+      },
+      "breakdownTitle": {
+        "en": "Product mix",
+        "pt": "Mix de produtos"
+      },
+      "detailTitle": {
+        "en": "Priority issue queue",
+        "pt": "Fila de problemas prioritários"
+      },
+      "finding": {
+        "en": "Volume is an intake signal, not a company quality score; response behavior provides the actionable context.",
+        "pt": "Volume é um sinal de entrada, não uma nota de qualidade da empresa; o comportamento de resposta traz o contexto acionável."
+      },
+      "action": {
+        "en": "Prioritize high-volume product-issue pairs with weaker timely-response performance.",
+        "pt": "Priorize pares produto-problema de alto volume com pior desempenho de resposta no prazo."
+      },
       "metrics": [
         {
           "id": "complaints",
@@ -157,10 +1032,10 @@
             "en": "Complaints received",
             "pt": "Reclamações recebidas"
           },
-          "value": 74076,
-          "previous": 0,
           "format": "integer",
-          "improvement": "down"
+          "improvement": "down",
+          "value": 74076,
+          "previous": null
         },
         {
           "id": "timely",
@@ -168,10 +1043,10 @@
             "en": "Timely response",
             "pt": "Resposta no prazo"
           },
-          "value": 0.9956801123170798,
-          "previous": 0,
           "format": "percent",
-          "improvement": "up"
+          "improvement": "up",
+          "value": 0.9956801123170798,
+          "previous": null
         },
         {
           "id": "companies",
@@ -179,10 +1054,10 @@
             "en": "Companies represented",
             "pt": "Empresas representadas"
           },
-          "value": 904.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 904,
+          "previous": null
         },
         {
           "id": "narratives",
@@ -190,10 +1065,10 @@
             "en": "Narrative coverage",
             "pt": "Cobertura de relatos"
           },
-          "value": 0.27444786435552676,
-          "previous": 0,
           "format": "percent",
-          "improvement": "up"
+          "improvement": "up",
+          "value": 0.27444786435552676,
+          "previous": null
         },
         {
           "id": "relief",
@@ -201,57 +1076,42 @@
             "en": "Monetary relief share",
             "pt": "Parcela com compensação"
           },
-          "value": 0.4738511798693234,
-          "previous": 0,
           "format": "percent",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 0.007303310113937037,
+          "previous": null
         }
       ],
-      "trendTitle": {
-        "en": "Complaint intake",
-        "pt": "Entrada de reclamações"
-      },
       "trend": [
         {
-          "label": "Jan 01",
-          "value": 5453,
-          "secondary": 99.7
+          "label": "2025-01-01",
+          "value": 5453
         },
         {
-          "label": "Jan 02",
-          "value": 12964,
-          "secondary": 99.7
+          "label": "2025-01-02",
+          "value": 12964
         },
         {
-          "label": "Jan 03",
-          "value": 14121,
-          "secondary": 99.7
+          "label": "2025-01-03",
+          "value": 14121
         },
         {
-          "label": "Jan 04",
-          "value": 7528,
-          "secondary": 99.0
+          "label": "2025-01-04",
+          "value": 7528
         },
         {
-          "label": "Jan 05",
-          "value": 5757,
-          "secondary": 99.0
+          "label": "2025-01-05",
+          "value": 5757
         },
         {
-          "label": "Jan 06",
-          "value": 13460,
-          "secondary": 99.7
+          "label": "2025-01-06",
+          "value": 13460
         },
         {
-          "label": "Jan 07",
-          "value": 14793,
-          "secondary": 99.7
+          "label": "2025-01-07",
+          "value": 14793
         }
       ],
-      "breakdownTitle": {
-        "en": "Product mix",
-        "pt": "Mix de produtos"
-      },
       "breakdown": [
         {
           "name": "Credit reporting or other personal consumer reports",
@@ -309,10 +1169,6 @@
           "timely_pct": 77.8
         }
       ],
-      "detailTitle": {
-        "en": "Priority issue queue",
-        "pt": "Fila de problemas prioritários"
-      },
       "detail": [
         {
           "product": "Credit reporting or other personal consumer reports",
@@ -378,18 +1234,18 @@
           "narratives": 160
         },
         {
-          "product": "Mortgage",
-          "issue": "Trouble during payment process",
-          "complaints": 274,
-          "timely_pct": 99.3,
-          "narratives": 184
-        },
-        {
           "product": "Credit card",
           "issue": "Problem with a company's investigation into an existing problem",
           "complaints": 274,
           "timely_pct": 100.0,
           "narratives": 27
+        },
+        {
+          "product": "Mortgage",
+          "issue": "Trouble during payment process",
+          "complaints": 274,
+          "timely_pct": 99.3,
+          "narratives": 184
         },
         {
           "product": "Credit card",
@@ -524,15 +1380,7 @@
           "timely_pct": 100.0,
           "narratives": 53
         }
-      ],
-      "finding": {
-        "en": "Volume is an intake signal, not a company quality score; response behavior provides the actionable context.",
-        "pt": "Volume é um sinal de entrada, não uma nota de qualidade da empresa; o comportamento de resposta traz o contexto acionável."
-      },
-      "action": {
-        "en": "Prioritize high-volume product-issue pairs with weaker timely-response performance.",
-        "pt": "Priorize pares produto-problema de alto volume com pior desempenho de resposta no prazo."
-      }
+      ]
     },
     {
       "id": "issues",
@@ -548,6 +1396,26 @@
         "en": "Which complaint themes are gaining operational relevance?",
         "pt": "Quais temas de reclamação estão ganhando relevância operacional?"
       },
+      "trendTitle": {
+        "en": "Active issue categories",
+        "pt": "Categorias de problema ativas"
+      },
+      "breakdownTitle": {
+        "en": "Issue concentration",
+        "pt": "Concentração de problemas"
+      },
+      "detailTitle": {
+        "en": "Issue evidence",
+        "pt": "Evidências dos problemas"
+      },
+      "finding": {
+        "en": "Issue taxonomy reveals where customer friction concentrates without claiming causal harm.",
+        "pt": "A taxonomia mostra onde o atrito se concentra sem afirmar dano causal."
+      },
+      "action": {
+        "en": "Track issue share and response performance together before escalating an emerging theme.",
+        "pt": "Acompanhe participação do problema e desempenho de resposta antes de escalar um tema emergente."
+      },
       "metrics": [
         {
           "id": "complaints",
@@ -555,10 +1423,10 @@
             "en": "Complaints received",
             "pt": "Reclamações recebidas"
           },
-          "value": 74076,
-          "previous": 0,
           "format": "integer",
-          "improvement": "down"
+          "improvement": "down",
+          "value": 74076,
+          "previous": null
         },
         {
           "id": "issues",
@@ -566,10 +1434,10 @@
             "en": "Issue categories",
             "pt": "Categorias de problema"
           },
-          "value": 80.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "down"
+          "improvement": "down",
+          "value": 80,
+          "previous": null
         },
         {
           "id": "top_issue_share",
@@ -577,10 +1445,10 @@
             "en": "Leading issue share",
             "pt": "Participação do tema líder"
           },
-          "value": 0.49441114531022196,
-          "previous": 0,
           "format": "percent",
-          "improvement": "down"
+          "improvement": "down",
+          "value": 0.49441114531022196,
+          "previous": null
         },
         {
           "id": "timely",
@@ -588,57 +1456,42 @@
             "en": "Timely response",
             "pt": "Resposta no prazo"
           },
-          "value": 0.9956801123170798,
-          "previous": 0,
           "format": "percent",
-          "improvement": "up"
+          "improvement": "up",
+          "value": 0.9956801123170798,
+          "previous": null
         }
       ],
-      "trendTitle": {
-        "en": "Active issue categories",
-        "pt": "Categorias de problema ativas"
-      },
       "trend": [
         {
-          "label": "Jan 01",
-          "value": 5453,
-          "secondary": 99.7
+          "label": "2025-01-01",
+          "value": 55
         },
         {
-          "label": "Jan 02",
-          "value": 12964,
-          "secondary": 99.7
+          "label": "2025-01-02",
+          "value": 67
         },
         {
-          "label": "Jan 03",
-          "value": 14121,
-          "secondary": 99.7
+          "label": "2025-01-03",
+          "value": 67
         },
         {
-          "label": "Jan 04",
-          "value": 7528,
-          "secondary": 99.0
+          "label": "2025-01-04",
+          "value": 62
         },
         {
-          "label": "Jan 05",
-          "value": 5757,
-          "secondary": 99.0
+          "label": "2025-01-05",
+          "value": 67
         },
         {
-          "label": "Jan 06",
-          "value": 13460,
-          "secondary": 99.7
+          "label": "2025-01-06",
+          "value": 69
         },
         {
-          "label": "Jan 07",
-          "value": 14793,
-          "secondary": 99.7
+          "label": "2025-01-07",
+          "value": 70
         }
       ],
-      "breakdownTitle": {
-        "en": "Issue concentration",
-        "pt": "Concentração de problemas"
-      },
       "breakdown": [
         {
           "name": "Incorrect information on your report",
@@ -716,10 +1569,6 @@
           "timely_pct": 100.0
         }
       ],
-      "detailTitle": {
-        "en": "Issue evidence",
-        "pt": "Evidências dos problemas"
-      },
       "detail": [
         {
           "product": "Credit reporting or other personal consumer reports",
@@ -785,18 +1634,18 @@
           "narratives": 160
         },
         {
-          "product": "Mortgage",
-          "issue": "Trouble during payment process",
-          "complaints": 274,
-          "timely_pct": 99.3,
-          "narratives": 184
-        },
-        {
           "product": "Credit card",
           "issue": "Problem with a company's investigation into an existing problem",
           "complaints": 274,
           "timely_pct": 100.0,
           "narratives": 27
+        },
+        {
+          "product": "Mortgage",
+          "issue": "Trouble during payment process",
+          "complaints": 274,
+          "timely_pct": 99.3,
+          "narratives": 184
         },
         {
           "product": "Credit card",
@@ -931,15 +1780,7 @@
           "timely_pct": 100.0,
           "narratives": 53
         }
-      ],
-      "finding": {
-        "en": "Issue taxonomy reveals where customer friction concentrates without claiming causal harm.",
-        "pt": "A taxonomia mostra onde o atrito se concentra sem afirmar dano causal."
-      },
-      "action": {
-        "en": "Track issue share and response performance together before escalating an emerging theme.",
-        "pt": "Acompanhe participação do problema e desempenho de resposta antes de escalar um tema emergente."
-      }
+      ]
     },
     {
       "id": "response",
@@ -955,6 +1796,26 @@
         "en": "Are companies responding consistently within the CFPB process window?",
         "pt": "As empresas respondem de forma consistente dentro do prazo do processo CFPB?"
       },
+      "trendTitle": {
+        "en": "Daily timely-response rate",
+        "pt": "Taxa diária de resposta no prazo"
+      },
+      "breakdownTitle": {
+        "en": "Response outcomes",
+        "pt": "Resultados das respostas"
+      },
+      "detailTitle": {
+        "en": "Company-product context",
+        "pt": "Contexto empresa-produto"
+      },
+      "finding": {
+        "en": "Company comparisons are restricted to operational response metrics and minimum sample sizes.",
+        "pt": "Comparações entre empresas ficam restritas a métricas operacionais e amostras mínimas."
+      },
+      "action": {
+        "en": "Investigate company-product combinations with adequate volume and below-peer timeliness.",
+        "pt": "Investigue combinações empresa-produto com volume adequado e pontualidade abaixo dos pares."
+      },
       "metrics": [
         {
           "id": "timely",
@@ -962,10 +1823,10 @@
             "en": "Timely response",
             "pt": "Resposta no prazo"
           },
-          "value": 0.9956801123170798,
-          "previous": 0,
           "format": "percent",
-          "improvement": "up"
+          "improvement": "up",
+          "value": 0.9956801123170798,
+          "previous": null
         },
         {
           "id": "untimely",
@@ -973,10 +1834,10 @@
             "en": "Untimely responses",
             "pt": "Respostas fora do prazo"
           },
-          "value": 319.9999999999999,
-          "previous": 0,
           "format": "integer",
-          "improvement": "down"
+          "improvement": "down",
+          "value": 320,
+          "previous": null
         },
         {
           "id": "relief",
@@ -984,10 +1845,10 @@
             "en": "Monetary relief share",
             "pt": "Parcela com compensação"
           },
-          "value": 0.4738511798693234,
-          "previous": 0,
           "format": "percent",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 0.007303310113937037,
+          "previous": null
         },
         {
           "id": "companies",
@@ -995,10 +1856,10 @@
             "en": "Companies represented",
             "pt": "Empresas representadas"
           },
-          "value": 904.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 904,
+          "previous": null
         },
         {
           "id": "responses",
@@ -1006,57 +1867,42 @@
             "en": "Response outcomes",
             "pt": "Resultados de resposta"
           },
-          "value": 4.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 4,
+          "previous": null
         }
       ],
-      "trendTitle": {
-        "en": "Daily timely-response rate",
-        "pt": "Taxa diária de resposta no prazo"
-      },
       "trend": [
         {
-          "label": "Jan 01",
-          "value": 5453,
-          "secondary": 99.7
+          "label": "2025-01-01",
+          "value": 0.9970658353200074
         },
         {
-          "label": "Jan 02",
-          "value": 12964,
-          "secondary": 99.7
+          "label": "2025-01-02",
+          "value": 0.9969145325516816
         },
         {
-          "label": "Jan 03",
-          "value": 14121,
-          "secondary": 99.7
+          "label": "2025-01-03",
+          "value": 0.9973089724523759
         },
         {
-          "label": "Jan 04",
-          "value": 7528,
-          "secondary": 99.0
+          "label": "2025-01-04",
+          "value": 0.9896386822529224
         },
         {
-          "label": "Jan 05",
-          "value": 5757,
-          "secondary": 99.0
+          "label": "2025-01-05",
+          "value": 0.989577905158937
         },
         {
-          "label": "Jan 06",
-          "value": 13460,
-          "secondary": 99.7
+          "label": "2025-01-06",
+          "value": 0.9965081723625557
         },
         {
-          "label": "Jan 07",
-          "value": 14793,
-          "secondary": 99.7
+          "label": "2025-01-07",
+          "value": 0.9972284188467518
         }
       ],
-      "breakdownTitle": {
-        "en": "Response outcomes",
-        "pt": "Resultados das respostas"
-      },
       "breakdown": [
         {
           "name": "Closed with explanation",
@@ -1079,17 +1925,13 @@
           "timely_pct": 0.0
         }
       ],
-      "detailTitle": {
-        "en": "Company-product context",
-        "pt": "Contexto empresa-produto"
-      },
       "detail": [
         {
           "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
           "product": "Credit reporting or other personal consumer reports",
           "complaints": 20684,
           "timely_pct": 100.0,
-          "relief_pct": 85.4,
+          "relief_pct": 0.0,
           "narrative_count": 4899
         },
         {
@@ -1097,7 +1939,7 @@
           "product": "Credit reporting or other personal consumer reports",
           "complaints": 20624,
           "timely_pct": 100.0,
-          "relief_pct": 6.1,
+          "relief_pct": 0.0,
           "narrative_count": 5104
         },
         {
@@ -1105,7 +1947,7 @@
           "product": "Credit reporting or other personal consumer reports",
           "complaints": 19805,
           "timely_pct": 100.0,
-          "relief_pct": 66.2,
+          "relief_pct": 0.0,
           "narrative_count": 4833
         },
         {
@@ -1113,7 +1955,7 @@
           "product": "Debt collection",
           "complaints": 396,
           "timely_pct": 100.0,
-          "relief_pct": 4.3,
+          "relief_pct": 0.0,
           "narrative_count": 89
         },
         {
@@ -1121,7 +1963,7 @@
           "product": "Debt collection",
           "complaints": 365,
           "timely_pct": 100.0,
-          "relief_pct": 90.4,
+          "relief_pct": 0.0,
           "narrative_count": 75
         },
         {
@@ -1129,7 +1971,7 @@
           "product": "Debt collection",
           "complaints": 343,
           "timely_pct": 100.0,
-          "relief_pct": 59.8,
+          "relief_pct": 0.0,
           "narrative_count": 66
         },
         {
@@ -1137,7 +1979,7 @@
           "product": "Debt collection",
           "complaints": 334,
           "timely_pct": 100.0,
-          "relief_pct": 35.6,
+          "relief_pct": 0.0,
           "narrative_count": 102
         },
         {
@@ -1145,7 +1987,7 @@
           "product": "Credit reporting or other personal consumer reports",
           "complaints": 278,
           "timely_pct": 100.0,
-          "relief_pct": 68.7,
+          "relief_pct": 0.0,
           "narrative_count": 12
         },
         {
@@ -1153,7 +1995,7 @@
           "product": "Credit reporting or other personal consumer reports",
           "complaints": 255,
           "timely_pct": 100.0,
-          "relief_pct": 23.1,
+          "relief_pct": 0.8,
           "narrative_count": 113
         },
         {
@@ -1169,7 +2011,7 @@
           "product": "Credit reporting or other personal consumer reports",
           "complaints": 205,
           "timely_pct": 99.0,
-          "relief_pct": 38.0,
+          "relief_pct": 0.0,
           "narrative_count": 45
         },
         {
@@ -1185,7 +2027,7 @@
           "product": "Debt collection",
           "complaints": 192,
           "timely_pct": 94.3,
-          "relief_pct": 43.2,
+          "relief_pct": 0.0,
           "narrative_count": 58
         },
         {
@@ -1193,7 +2035,7 @@
           "product": "Debt collection",
           "complaints": 180,
           "timely_pct": 100.0,
-          "relief_pct": 47.2,
+          "relief_pct": 0.6,
           "narrative_count": 54
         },
         {
@@ -1201,7 +2043,7 @@
           "product": "Credit card",
           "complaints": 171,
           "timely_pct": 100.0,
-          "relief_pct": 1.2,
+          "relief_pct": 0.0,
           "narrative_count": 15
         },
         {
@@ -1209,7 +2051,7 @@
           "product": "Credit card",
           "complaints": 162,
           "timely_pct": 100.0,
-          "relief_pct": 88.9,
+          "relief_pct": 0.0,
           "narrative_count": 11
         },
         {
@@ -1217,7 +2059,7 @@
           "product": "Credit card",
           "complaints": 152,
           "timely_pct": 100.0,
-          "relief_pct": 56.6,
+          "relief_pct": 0.0,
           "narrative_count": 13
         },
         {
@@ -1225,7 +2067,7 @@
           "product": "Credit card",
           "complaints": 143,
           "timely_pct": 100.0,
-          "relief_pct": 58.7,
+          "relief_pct": 30.1,
           "narrative_count": 89
         },
         {
@@ -1233,7 +2075,7 @@
           "product": "Checking or savings account",
           "complaints": 141,
           "timely_pct": 100.0,
-          "relief_pct": 14.2,
+          "relief_pct": 9.9,
           "narrative_count": 77
         },
         {
@@ -1241,7 +2083,7 @@
           "product": "Checking or savings account",
           "complaints": 139,
           "timely_pct": 100.0,
-          "relief_pct": 11.5,
+          "relief_pct": 9.4,
           "narrative_count": 73
         },
         {
@@ -1249,7 +2091,7 @@
           "product": "Credit card",
           "complaints": 136,
           "timely_pct": 100.0,
-          "relief_pct": 29.4,
+          "relief_pct": 8.8,
           "narrative_count": 74
         },
         {
@@ -1257,7 +2099,7 @@
           "product": "Credit card",
           "complaints": 123,
           "timely_pct": 100.0,
-          "relief_pct": 22.0,
+          "relief_pct": 17.1,
           "narrative_count": 75
         },
         {
@@ -1265,8 +2107,16 @@
           "product": "Credit reporting or other personal consumer reports",
           "complaints": 104,
           "timely_pct": 100.0,
-          "relief_pct": 20.2,
+          "relief_pct": 1.0,
           "narrative_count": 48
+        },
+        {
+          "company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+          "product": "Checking or savings account",
+          "complaints": 102,
+          "timely_pct": 100.0,
+          "relief_pct": 40.2,
+          "narrative_count": 60
         },
         {
           "company": "John C. Heath, Attorney at Law, PLLC",
@@ -1277,19 +2127,11 @@
           "narrative_count": 59
         },
         {
-          "company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
-          "product": "Checking or savings account",
-          "complaints": 102,
-          "timely_pct": 100.0,
-          "relief_pct": 49.0,
-          "narrative_count": 60
-        },
-        {
           "company": "Resurgent Capital Services L.P.",
           "product": "Credit reporting or other personal consumer reports",
           "complaints": 100,
           "timely_pct": 100.0,
-          "relief_pct": 28.0,
+          "relief_pct": 0.0,
           "narrative_count": 40
         },
         {
@@ -1297,42 +2139,34 @@
           "product": "Credit card",
           "complaints": 99,
           "timely_pct": 100.0,
-          "relief_pct": 20.2,
+          "relief_pct": 11.1,
           "narrative_count": 59
-        },
-        {
-          "company": "CITIBANK, N.A.",
-          "product": "Credit reporting or other personal consumer reports",
-          "complaints": 96,
-          "timely_pct": 100.0,
-          "relief_pct": 72.9,
-          "narrative_count": 36
         },
         {
           "company": "CCS Financial Services, Inc.",
           "product": "Debt collection",
           "complaints": 96,
           "timely_pct": 47.9,
-          "relief_pct": 59.4,
+          "relief_pct": 0.0,
           "narrative_count": 24
+        },
+        {
+          "company": "CITIBANK, N.A.",
+          "product": "Credit reporting or other personal consumer reports",
+          "complaints": 96,
+          "timely_pct": 100.0,
+          "relief_pct": 3.1,
+          "narrative_count": 36
         },
         {
           "company": "AMERICAN EXPRESS COMPANY",
           "product": "Credit card",
           "complaints": 93,
           "timely_pct": 100.0,
-          "relief_pct": 30.1,
+          "relief_pct": 14.0,
           "narrative_count": 54
         }
-      ],
-      "finding": {
-        "en": "Company comparisons are restricted to operational response metrics and minimum sample sizes.",
-        "pt": "Comparações entre empresas ficam restritas a métricas operacionais e amostras mínimas."
-      },
-      "action": {
-        "en": "Investigate company-product combinations with adequate volume and below-peer timeliness.",
-        "pt": "Investigue combinações empresa-produto com volume adequado e pontualidade abaixo dos pares."
-      }
+      ]
     },
     {
       "id": "narratives",
@@ -1345,8 +2179,28 @@
         "pt": "Sinal textual explicável"
       },
       "question": {
-        "en": "What language in published narratives explains the structured issue categories?",
-        "pt": "Que linguagem nos relatos publicados explica as categorias estruturadas?"
+        "en": "Which keyword groups appear in this scope, and how much narrative coverage is there?",
+        "pt": "Quais grupos de palavras aparecem no recorte e qual é a cobertura de relatos?"
+      },
+      "trendTitle": {
+        "en": "Published narratives by day",
+        "pt": "Relatos publicados por dia"
+      },
+      "breakdownTitle": {
+        "en": "Explainable topic groups",
+        "pt": "Grupos de tópicos explicáveis"
+      },
+      "detailTitle": {
+        "en": "Aggregate topic evidence",
+        "pt": "Evidência agregada por tópico"
+      },
+      "finding": {
+        "en": "Keyword topic groups support triage but do not replace human review or establish truth.",
+        "pt": "Grupos por palavras-chave apoiam triagem, mas não substituem revisão humana nem estabelecem verdade."
+      },
+      "action": {
+        "en": "Compare text availability before interpreting the keyword groups. No individual text is included here.",
+        "pt": "Compare a disponibilidade de texto antes de interpretar os grupos. Nenhum relato individual é incluído aqui."
       },
       "metrics": [
         {
@@ -1355,10 +2209,10 @@
             "en": "Published narratives",
             "pt": "Relatos publicados"
           },
-          "value": 20330.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "up"
+          "improvement": "up",
+          "value": 20330,
+          "previous": null
         },
         {
           "id": "narratives",
@@ -1366,10 +2220,10 @@
             "en": "Narrative coverage",
             "pt": "Cobertura de relatos"
           },
-          "value": 0.27444786435552676,
-          "previous": 0,
           "format": "percent",
-          "improvement": "up"
+          "improvement": "up",
+          "value": 0.27444786435552676,
+          "previous": null
         },
         {
           "id": "topics",
@@ -1377,10 +2231,10 @@
             "en": "Explainable topics",
             "pt": "Tópicos explicáveis"
           },
-          "value": 6.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 6,
+          "previous": null
         },
         {
           "id": "missing_narratives",
@@ -1388,309 +2242,118 @@
             "en": "Records without narrative",
             "pt": "Registros sem relato"
           },
-          "value": 53746.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "down"
+          "improvement": "down",
+          "value": 53746,
+          "previous": null
         }
       ],
-      "trendTitle": {
-        "en": "Published narratives by day",
-        "pt": "Relatos publicados por dia"
-      },
       "trend": [
         {
-          "label": "Jan 01",
-          "value": 5453,
-          "secondary": 99.7
+          "label": "2025-01-01",
+          "value": 1437
         },
         {
-          "label": "Jan 02",
-          "value": 12964,
-          "secondary": 99.7
+          "label": "2025-01-02",
+          "value": 3570
         },
         {
-          "label": "Jan 03",
-          "value": 14121,
-          "secondary": 99.7
+          "label": "2025-01-03",
+          "value": 4014
         },
         {
-          "label": "Jan 04",
-          "value": 7528,
-          "secondary": 99.0
+          "label": "2025-01-04",
+          "value": 1892
         },
         {
-          "label": "Jan 05",
-          "value": 5757,
-          "secondary": 99.0
+          "label": "2025-01-05",
+          "value": 1572
         },
         {
-          "label": "Jan 06",
-          "value": 13460,
-          "secondary": 99.7
+          "label": "2025-01-06",
+          "value": 3724
         },
         {
-          "label": "Jan 07",
-          "value": 14793,
-          "secondary": 99.7
+          "label": "2025-01-07",
+          "value": 4121
         }
       ],
-      "breakdownTitle": {
-        "en": "Explainable topic groups",
-        "pt": "Grupos de tópicos explicáveis"
-      },
       "breakdown": [
         {
           "name": "Credit reporting accuracy",
           "value": 35240,
-          "timely_pct": 99.9,
-          "narratives": 7325
+          "narratives": 7325,
+          "timely_pct": 99.9
         },
         {
           "name": "Other service issues",
           "value": 25791,
-          "timely_pct": 99.5,
-          "narratives": 2503
+          "narratives": 2503,
+          "timely_pct": 99.5
         },
         {
           "name": "Identity & fraud",
           "value": 7731,
-          "timely_pct": 99.8,
-          "narratives": 7509
+          "narratives": 7509,
+          "timely_pct": 99.8
         },
         {
           "name": "Debt collection",
           "value": 2525,
-          "timely_pct": 97.9,
-          "narratives": 459
+          "narratives": 459,
+          "timely_pct": 97.9
         },
         {
           "name": "Payments & fees",
           "value": 2475,
-          "timely_pct": 97.9,
-          "narratives": 2229
+          "narratives": 2229,
+          "timely_pct": 97.9
         },
         {
           "name": "Account access",
           "value": 314,
-          "timely_pct": 97.1,
-          "narratives": 305
+          "narratives": 305,
+          "timely_pct": 97.1
         }
       ],
-      "detailTitle": {
-        "en": "Narrative evidence",
-        "pt": "Evidência textual"
-      },
       "detail": [
         {
-          "received": "2025-01-07",
-          "product": "Checking or savings account",
-          "issue": "Managing an account",
-          "company": "M&T BANK CORPORATION",
-          "state": "PA",
-          "narrative_excerpt": "Beginning end of XXXX XXXX I noticed I had been a victim of someone ( a foreign man ) hacked into my XXXX Account and had access to all my personal information, had my phone calls "
+          "name": "Credit reporting accuracy",
+          "value": 35240,
+          "narratives": 7325,
+          "timely_pct": 99.9
         },
         {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Improper use of your report",
-          "company": "Experian Information Solutions Inc.",
-          "state": "GA",
-          "narrative_excerpt": "I recently checked my credit report and saw accounts reporting that i do not recognize."
+          "name": "Other service issues",
+          "value": 25791,
+          "narratives": 2503,
+          "timely_pct": 99.5
         },
         {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Improper use of your report",
-          "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
-          "state": "GA",
-          "narrative_excerpt": "I recently checked my credit report and saw accounts reporting that i do not recognize."
+          "name": "Identity & fraud",
+          "value": 7731,
+          "narratives": 7509,
+          "timely_pct": 99.8
         },
         {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Improper use of your report",
-          "company": "EQUIFAX, INC.",
-          "state": "VA",
-          "narrative_excerpt": "I've recently received a copy of my credit report and noticed several inaccuracies and unauthorized accounts/information to my credit report. These remarks have been detrimental to"
+          "name": "Debt collection",
+          "value": 2525,
+          "narratives": 459,
+          "timely_pct": 97.9
         },
         {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Incorrect information on your report",
-          "company": "EQUIFAX, INC.",
-          "state": "FL",
-          "narrative_excerpt": "My account with XXXXXXXX XXXX XXXX XXXX XXXX XXXX was never late! I have had exceptional payment history witH XXXX  XXXX and all payments were placed on Autopay. This late payment "
+          "name": "Payments & fees",
+          "value": 2475,
+          "narratives": 2229,
+          "timely_pct": 97.9
         },
         {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Incorrect information on your report",
-          "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
-          "state": "FL",
-          "narrative_excerpt": "This morning, I discovered accounts on my credit report that are completely inaccurate, and Im utterly baffled about how this happened. Ive checked my credit report like I always d"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Incorrect information on your report",
-          "company": "EQUIFAX, INC.",
-          "state": "FL",
-          "narrative_excerpt": "When I checked my credit report this morning, I was shocked to find accounts that dont belong to me, and I cant figure out how they got there. Ive been regularly monitoring my cred"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Incorrect information on your report",
-          "company": "Experian Information Solutions Inc.",
-          "state": "SC",
-          "narrative_excerpt": "I have already filed a complaint with the three credit bureaus regarding negative items on my credit report. However, my complaint was ignored, and I was wrongfully accused of usin"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Vehicle loan or lease",
-          "issue": "Repossession",
-          "company": "ALLY FINANCIAL INC.",
-          "state": "DE",
-          "narrative_excerpt": "XXXX XXXX XXXX XXXX XXXX XXXX, Delaware XXXX XXXX ( XXXX ) XXXX XX/XX/XXXX Ally Financial [ Address for Ally Financial Customer Service or Legal Department ] Subject : Request for "
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Incorrect information on your report",
-          "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
-          "state": "LA",
-          "narrative_excerpt": "The credit report reported is inaccurate because I sold my vehicle to a dealership on XX/XX/year>, which was dated before my next car payment was due. The dealership, XXXX of XXXX "
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Improper use of your report",
-          "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
-          "state": "TX",
-          "narrative_excerpt": "I did not approve these transactions to be included in my consumer report, neither in writing nor verbally. Therefore, I formally request that these accounts be blocked and removed"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Problem with a company's investigation into an existing problem",
-          "company": "EQUIFAX, INC.",
-          "state": "MD",
-          "narrative_excerpt": "My credit reports are inaccurate. These inaccuracies are causing creditors to deny me credit. You have the duty to report accurate information about consumers. Please investigate t"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Problem with a company's investigation into an existing problem",
-          "company": "Experian Information Solutions Inc.",
-          "state": "MD",
-          "narrative_excerpt": "My credit reports are inaccurate. These inaccuracies are causing creditors to deny me credit. You have the duty to report accurate information about consumers. Please investigate t"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Incorrect information on your report",
-          "company": "EQUIFAX, INC.",
-          "state": "PA",
-          "narrative_excerpt": "Subject : Dispute of Inaccurate Information on Credit Report and violation to the Fair credit reporting act. \n\nComplaint Summary : I am submitting this complaint against [ Credit B"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Incorrect information on your report",
-          "company": "EQUIFAX, INC.",
-          "state": "TX",
-          "narrative_excerpt": "My account with EQUIFAX XXXX XXXX was never late! I have had exceptional payment history all payments were placed on Autopay. This late payment that is reporting is a result on a s"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Checking or savings account",
-          "issue": "Managing an account",
-          "company": "Comerica",
-          "state": "TX",
-          "narrative_excerpt": "It stared in XX/XX/year> they blocked the card because my information was not updated and the I updated it and corrected information at the social security office and direct expres"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Improper use of your report",
-          "company": "EQUIFAX, INC.",
-          "state": "IL",
-          "narrative_excerpt": "XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXXXXX XXXX and Equifax This CFPB complaint has been filed to request pursuant to FCRA 605B ( 15 U.S.C. 1681"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Improper use of your report",
-          "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
-          "state": "IL",
-          "narrative_excerpt": "XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXXXXX, Transunion XXXX and XXXX This CFPB complaint has been filed to request pursuant to FCRA 605B ( 15 U.S.C. "
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Improper use of your report",
-          "company": "Experian Information Solutions Inc.",
-          "state": "TX",
-          "narrative_excerpt": "I did not approve these transactions to be included in my consumer report, neither in writing nor verbally. Therefore, I formally request that these accounts be blocked and removed"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Problem with a company's investigation into an existing problem",
-          "company": "Experian Information Solutions Inc.",
-          "state": "IN",
-          "narrative_excerpt": "I received information someone had used my identity to open an XXXX  account in my name .I reported it to XXXX  by email and phone and was told they would investigate. Then same da"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Problem with a company's investigation into an existing problem",
-          "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
-          "state": "MD",
-          "narrative_excerpt": "My credit reports are inaccurate. These inaccuracies are causing creditors to deny me credit. You have the duty to report accurate information about consumers. Please investigate t"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Incorrect information on your report",
-          "company": "SYNCHRONY FINANCIAL",
-          "state": "MA",
-          "narrative_excerpt": "My credit report claims that I have too many phone numbers listed, which surprises me as I have never had a phone account ; I have only had prepaid phones. To add to this matter, I"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit reporting or other personal consumer reports",
-          "issue": "Improper use of your report",
-          "company": "EQUIFAX, INC.",
-          "state": "NY",
-          "narrative_excerpt": "My information was exposed in a data breach and to the dark web per my credit report. The only accounts I have is car note, and two credit cards. It has other people name connect t"
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Money transfer, virtual currency, or money service",
-          "issue": "Fraud or scam",
-          "company": "Early Warning Services, LLC",
-          "state": "WA",
-          "narrative_excerpt": "Several transactions were made through XXXX XXXX XXXX and XXXX XXXX for a scholarship program to one XXXX XXXX amounting to {$11000.00} as a representative of a XXXX XXXX  program."
-        },
-        {
-          "received": "2025-01-07",
-          "product": "Credit card",
-          "issue": "Other features, terms, or problems",
-          "company": "CITIBANK, N.A.",
-          "state": "WA",
-          "narrative_excerpt": "Each year, I receive my Costco rewards certificate via email. For year XXXX, issued in XX/XX/XXXX, I have no email record of this certificate. The certificate expired XX/XX/XXXX. ("
+          "name": "Account access",
+          "value": 314,
+          "narratives": 305,
+          "timely_pct": 97.1
         }
-      ],
-      "finding": {
-        "en": "Keyword topic groups support triage but do not replace human review or establish truth.",
-        "pt": "Grupos por palavras-chave apoiam triagem, mas não substituem revisão humana nem estabelecem verdade."
-      },
-      "action": {
-        "en": "Use excerpts to formulate a review hypothesis, then validate it with operations and compliance.",
-        "pt": "Use trechos para formular uma hipótese de revisão e valide com operações e compliance."
-      }
+      ]
     },
     {
       "id": "context",
@@ -1706,6 +2369,26 @@
         "en": "How do product and geography change the service picture?",
         "pt": "Como produto e geografia mudam o cenário de atendimento?"
       },
+      "trendTitle": {
+        "en": "Jurisdictions active by day",
+        "pt": "Jurisdições ativas por dia"
+      },
+      "breakdownTitle": {
+        "en": "Jurisdiction context",
+        "pt": "Contexto por jurisdição"
+      },
+      "detailTitle": {
+        "en": "Product and issue context",
+        "pt": "Contexto de produto e problema"
+      },
+      "finding": {
+        "en": "Complaint mix varies by product and geography, making unsegmented company rankings misleading.",
+        "pt": "O mix varia por produto e geografia, tornando rankings não segmentados enganosos."
+      },
+      "action": {
+        "en": "Compare like-for-like product, period and geography before allocating service capacity.",
+        "pt": "Compare produto, período e geografia equivalentes antes de alocar capacidade de atendimento."
+      },
       "metrics": [
         {
           "id": "complaints",
@@ -1713,10 +2396,10 @@
             "en": "Complaints in scope",
             "pt": "Reclamações no recorte"
           },
-          "value": 74076,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 74076,
+          "previous": null
         },
         {
           "id": "states",
@@ -1724,10 +2407,10 @@
             "en": "Jurisdictions represented",
             "pt": "Jurisdições representadas"
           },
-          "value": 57.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 57,
+          "previous": null
         },
         {
           "id": "products",
@@ -1735,10 +2418,10 @@
             "en": "Products",
             "pt": "Produtos"
           },
-          "value": 11.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 11,
+          "previous": null
         },
         {
           "id": "companies",
@@ -1746,57 +2429,42 @@
             "en": "Companies represented",
             "pt": "Empresas representadas"
           },
-          "value": 904.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 904,
+          "previous": null
         }
       ],
-      "trendTitle": {
-        "en": "Jurisdictions active by day",
-        "pt": "Jurisdições ativas por dia"
-      },
       "trend": [
         {
-          "label": "Jan 01",
-          "value": 5453,
-          "secondary": 99.7
+          "label": "2025-01-01",
+          "value": 53
         },
         {
-          "label": "Jan 02",
-          "value": 12964,
-          "secondary": 99.7
+          "label": "2025-01-02",
+          "value": 56
         },
         {
-          "label": "Jan 03",
-          "value": 14121,
-          "secondary": 99.7
+          "label": "2025-01-03",
+          "value": 55
         },
         {
-          "label": "Jan 04",
-          "value": 7528,
-          "secondary": 99.0
+          "label": "2025-01-04",
+          "value": 54
         },
         {
-          "label": "Jan 05",
-          "value": 5757,
-          "secondary": 99.0
+          "label": "2025-01-05",
+          "value": 47
         },
         {
-          "label": "Jan 06",
-          "value": 13460,
-          "secondary": 99.7
+          "label": "2025-01-06",
+          "value": 55
         },
         {
-          "label": "Jan 07",
-          "value": 14793,
-          "secondary": 99.7
+          "label": "2025-01-07",
+          "value": 52
         }
       ],
-      "breakdownTitle": {
-        "en": "Jurisdiction context",
-        "pt": "Contexto por jurisdição"
-      },
       "breakdown": [
         {
           "name": "FL",
@@ -1874,10 +2542,6 @@
           "timely_pct": 98.6
         }
       ],
-      "detailTitle": {
-        "en": "Product and issue context",
-        "pt": "Contexto de produto e problema"
-      },
       "detail": [
         {
           "product": "Credit reporting or other personal consumer reports",
@@ -1943,18 +2607,18 @@
           "narratives": 160
         },
         {
-          "product": "Mortgage",
-          "issue": "Trouble during payment process",
-          "complaints": 274,
-          "timely_pct": 99.3,
-          "narratives": 184
-        },
-        {
           "product": "Credit card",
           "issue": "Problem with a company's investigation into an existing problem",
           "complaints": 274,
           "timely_pct": 100.0,
           "narratives": 27
+        },
+        {
+          "product": "Mortgage",
+          "issue": "Trouble during payment process",
+          "complaints": 274,
+          "timely_pct": 99.3,
+          "narratives": 184
         },
         {
           "product": "Credit card",
@@ -2089,15 +2753,7 @@
           "timely_pct": 100.0,
           "narratives": 53
         }
-      ],
-      "finding": {
-        "en": "Complaint mix varies by product and geography, making unsegmented company rankings misleading.",
-        "pt": "O mix varia por produto e geografia, tornando rankings não segmentados enganosos."
-      },
-      "action": {
-        "en": "Compare like-for-like product, period and geography before allocating service capacity.",
-        "pt": "Compare produto, período e geografia equivalentes antes de alocar capacidade de atendimento."
-      }
+      ]
     },
     {
       "id": "trust",
@@ -2113,6 +2769,26 @@
         "en": "What can and cannot be concluded from public complaint data?",
         "pt": "O que pode e não pode ser concluído com dados públicos de reclamações?"
       },
+      "trendTitle": {
+        "en": "Critical-field completeness",
+        "pt": "Completude dos campos críticos"
+      },
+      "breakdownTitle": {
+        "en": "Product coverage",
+        "pt": "Cobertura de produtos"
+      },
+      "detailTitle": {
+        "en": "Quality checks",
+        "pt": "Verificações de qualidade"
+      },
+      "finding": {
+        "en": "The database is not statistically representative and has no customer or transaction denominator.",
+        "pt": "A base não é estatisticamente representativa e não possui denominador de clientes ou transações."
+      },
+      "action": {
+        "en": "Never label a company best or worst from raw complaint volume; disclose recency and publication limitations.",
+        "pt": "Nunca classifique empresa como melhor ou pior pelo volume bruto; divulgue limitações de recência e publicação."
+      },
       "metrics": [
         {
           "id": "rows",
@@ -2120,10 +2796,10 @@
             "en": "Rows modeled",
             "pt": "Linhas modeladas"
           },
-          "value": 74076,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 74076,
+          "previous": null
         },
         {
           "id": "products",
@@ -2131,10 +2807,10 @@
             "en": "Products",
             "pt": "Produtos"
           },
-          "value": 11.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 11,
+          "previous": null
         },
         {
           "id": "companies",
@@ -2142,10 +2818,10 @@
             "en": "Companies represented",
             "pt": "Empresas representadas"
           },
-          "value": 904.0,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 904,
+          "previous": null
         },
         {
           "id": "days",
@@ -2153,57 +2829,42 @@
             "en": "Coverage days",
             "pt": "Dias cobertos"
           },
-          "value": 7,
-          "previous": 0,
           "format": "integer",
-          "improvement": "neutral"
+          "improvement": "neutral",
+          "value": 7,
+          "previous": null
         }
       ],
-      "trendTitle": {
-        "en": "Critical-field completeness",
-        "pt": "Completude dos campos críticos"
-      },
       "trend": [
         {
-          "label": "Jan 01",
-          "value": 5453,
-          "secondary": 99.7
+          "label": "2025-01-01",
+          "value": 1.0
         },
         {
-          "label": "Jan 02",
-          "value": 12964,
-          "secondary": 99.7
+          "label": "2025-01-02",
+          "value": 1.0
         },
         {
-          "label": "Jan 03",
-          "value": 14121,
-          "secondary": 99.7
+          "label": "2025-01-03",
+          "value": 1.0
         },
         {
-          "label": "Jan 04",
-          "value": 7528,
-          "secondary": 99.0
+          "label": "2025-01-04",
+          "value": 1.0
         },
         {
-          "label": "Jan 05",
-          "value": 5757,
-          "secondary": 99.0
+          "label": "2025-01-05",
+          "value": 1.0
         },
         {
-          "label": "Jan 06",
-          "value": 13460,
-          "secondary": 99.7
+          "label": "2025-01-06",
+          "value": 1.0
         },
         {
-          "label": "Jan 07",
-          "value": 14793,
-          "secondary": 99.7
+          "label": "2025-01-07",
+          "value": 1.0
         }
       ],
-      "breakdownTitle": {
-        "en": "Product coverage",
-        "pt": "Cobertura de produtos"
-      },
       "breakdown": [
         {
           "name": "Credit reporting or other personal consumer reports",
@@ -2261,10 +2922,6 @@
           "timely_pct": 77.8
         }
       ],
-      "detailTitle": {
-        "en": "Quality checks",
-        "pt": "Verificações de qualidade"
-      },
       "detail": [
         {
           "product": "Credit reporting or other personal consumer reports",
@@ -2330,18 +2987,18 @@
           "narratives": 160
         },
         {
-          "product": "Mortgage",
-          "issue": "Trouble during payment process",
-          "complaints": 274,
-          "timely_pct": 99.3,
-          "narratives": 184
-        },
-        {
           "product": "Credit card",
           "issue": "Problem with a company's investigation into an existing problem",
           "complaints": 274,
           "timely_pct": 100.0,
           "narratives": 27
+        },
+        {
+          "product": "Mortgage",
+          "issue": "Trouble during payment process",
+          "complaints": 274,
+          "timely_pct": 99.3,
+          "narratives": 184
         },
         {
           "product": "Credit card",
@@ -2476,15 +3133,7 @@
           "timely_pct": 100.0,
           "narratives": 53
         }
-      ],
-      "finding": {
-        "en": "The database is not statistically representative and has no customer or transaction denominator.",
-        "pt": "A base não é estatisticamente representativa e não possui denominador de clientes ou transações."
-      },
-      "action": {
-        "en": "Never label a company best or worst from raw complaint volume; disclose recency and publication limitations.",
-        "pt": "Nunca classifique empresa como melhor ou pior pelo volume bruto; divulgue limitações de recência e publicação."
-      }
+      ]
     }
   ]
 }

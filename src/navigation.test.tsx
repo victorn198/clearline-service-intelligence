@@ -12,7 +12,7 @@ vi.mock('./SemanticLab', () => ({ default: ({ lang }: { lang: string }) => <div 
 vi.mock('./queryMart', () => ({ queryMart: vi.fn() }))
 beforeEach(() => {
   localStorage.clear(); window.history.replaceState({}, '', '/')
-  vi.stubGlobal('fetch', vi.fn(async () => ({ json: async () => dashboard })))
+  vi.stubGlobal('fetch', vi.fn(async () => ({ ok: true, json: async () => dashboard })))
   vi.stubGlobal('scrollTo', vi.fn())
   vi.mocked(queryMart).mockReset().mockResolvedValue({ current: {}, previous: {}, trend: [], breakdown: [], detail: [], context: { topDriver: 'Test', topShare: 0, dimension: 'product', canDrill: true, comparisonAvailable: false, currentStart: '2025-01-01', currentEnd: '2025-01-07' } })
 })

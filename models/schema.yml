@@ -1,7 +1,7 @@
 version: 2
 models:
   - name: mart_response_performance
-    description: Operational response metrics at company and product grain.
+    description: One company and product with at least 25 complaints. Timeliness uses known flags; monetary relief uses all complaints.
     columns:
       - name: company
         tests: [not_null]
@@ -10,4 +10,6 @@ models:
       - name: complaints
         tests: [not_null]
       - name: timely_rate
+        description: Null when the group has no known timely-response flag.
+      - name: monetary_relief_rate
         tests: [not_null]

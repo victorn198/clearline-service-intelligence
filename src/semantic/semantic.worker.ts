@@ -21,7 +21,7 @@ self.onmessage = async (event: MessageEvent<{ rows: Pick<Narrative, 'id' | 'narr
     await infer(extractor as unknown as Extractor, event.data.rows, (id, result, done) => self.postMessage({ type: 'result', id, result, done }))
     await extractor.dispose()
     self.postMessage({ type: 'complete' })
-  } catch (error) {
-    self.postMessage({ type: 'error', message: error instanceof Error ? error.message : String(error) })
+  } catch {
+    self.postMessage({ type: 'error', message: 'Local inference unavailable' })
   }
 }

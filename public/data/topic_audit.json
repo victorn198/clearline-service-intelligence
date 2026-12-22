@@ -1,6 +1,7 @@
 {
   "method": "explainable_keyword_rules",
-  "sample_rows": 50000,
+  "sample_rows": 74076,
+  "scope": "All complaint rows in this snapshot; published narrative where available, otherwise issue label.",
   "rules": {
     "Identity & fraud": [
       "identity",
@@ -32,12 +33,12 @@
     ]
   },
   "distribution": {
-    "Credit reporting accuracy": 23642,
-    "Other service issues": 17486,
-    "Identity & fraud": 5254,
-    "Debt collection": 1775,
-    "Payments & fees": 1628,
-    "Account access": 215
+    "Credit reporting accuracy": 35240,
+    "Other service issues": 25791,
+    "Identity & fraud": 7731,
+    "Debt collection": 2525,
+    "Payments & fees": 2475,
+    "Account access": 314
   },
-  "limitation": "Topics support triage and do not establish truth, causality, or regulatory findings."
+  "limitation": "Keyword groups support triage. Coverage is not model accuracy, representativeness, truth or causality."
 }

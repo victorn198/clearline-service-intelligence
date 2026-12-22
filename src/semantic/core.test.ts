@@ -63,9 +63,9 @@ describe('semantic classification contracts', () => {
   it('exports every supplied filtered row with source, revision and distinct methods, including pending/null results', () => {
     const rows = filterRows(evidence(fixtures, correct(state, 'a', 'access')), { ...EMPTY_FILTERS, product: 'Card' })
     const exported = exportRecords(rows, 'dataset-v1')
-    expect(exported.map(r => r.complaint_id)).toEqual(['a', 'c'])
-    expect(exported[0]).toMatchObject({ baseline_label: 'identity', semantic_label: 'payments', human_override: 'access', effective_method: 'human_override', semantic_method: 'semantic_similarity', model_revision: MODEL.revision, source_url: 'https://example.org/a' })
-    expect(exported[1]).toMatchObject({ semantic_label: null, cosine_similarity: null, model_status: 'not_run', timely_response: null })
+    expect(exported.map(r => r.example_id)).toEqual(['a', 'c'])
+    expect(exported[0]).toMatchObject({ baseline_label: 'identity', semantic_label: 'payments', human_override: 'access', effective_method: 'human_override', semantic_method: 'semantic_similarity', model_revision: MODEL.revision, source: 'ClearLine authored synthetic exercises' })
+    expect(exported[1]).toMatchObject({ semantic_label: null, cosine_similarity: null, model_status: 'not_run' })
     expect(Object.keys(exported[0]).some(k => /duration|refund_amount|probability/.test(k))).toBe(false)
     expect(exportCSV([], 'dataset-v1')).toBe('')
   })
@@ -77,7 +77,7 @@ describe('semantic classification contracts', () => {
   })
 })
 
-describe('public source integrity and session isolation', () => {
+describe('archived snapshot integrity (not shipped) and session isolation', () => {
   it('contains unique public source IDs, original source dates and a strict monetary relief flag', () => {
     expect(new Set(sample.rows.map(r => r.id)).size).toBe(200)
     expect(sample.meta.sourceSha256).toMatch(/^[a-f0-9]{64}$/)

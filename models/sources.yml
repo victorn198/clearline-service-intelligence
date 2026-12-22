@@ -4,3 +4,5 @@ sources:
     schema: main
     tables:
       - name: company_product_signal
+      - name: complaints
+        description: Structured operational records, one per complaint; no narrative text.
