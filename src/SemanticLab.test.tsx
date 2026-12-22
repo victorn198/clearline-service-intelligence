@@ -66,6 +66,8 @@ describe('laboratory interactions without a browser or remote inference', () => 
   it('applies and undoes a human correction without replacing computed results, and restores it on remount', async () => {
     sessionStorage.setItem(sessionKey(data.meta.version), JSON.stringify({ results: { [records[0].id]: computed }, overrides: {} }))
     const view = render(<SemanticLab lang="en"/>); await loaded()
+    // Finish the initial example-selection effect before simulating a visitor's choice.
+    await act(async () => {})
     const review = screen.getByRole('region', { name: 'Synthetic example and human review' })
     fireEvent.change(within(review).getByLabelText('Human correction'), { target: { value: 'identity' } })
     fireEvent.click(within(review).getByRole('button', { name: 'Apply correction' }))
