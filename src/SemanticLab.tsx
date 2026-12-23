@@ -1,3 +1,4 @@
+import { SemanticCalculationNotes } from './CalculationNotes'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Download, FlaskConical, Play, RotateCcw, Square } from 'lucide-react'
 import type { Lang } from './types'
@@ -113,6 +114,7 @@ export default function SemanticLab({ lang }: { lang: Lang }) {
       <div className="lab-contract"><p><strong>{dataset.rows.length} {tr('fictional English examples', 'exemplos fictícios em inglês')}</strong>. {tr('Review the same exercise with keyword rules, an optional local model and your own correction. These are not CFPB records or a benchmark. Dashboard filters and totals are separate.', 'Revise o mesmo exercício com regras, modelo local opcional e sua própria correção. Não são registros do CFPB nem um benchmark. Os filtros e totais do painel são independentes.')}</p></div>
     </section>
     <section className="panel lab-model" aria-label={tr('Model analysis', 'Análise com modelo')}>
+      <SemanticCalculationNotes lang={lang}/>
       <div className="lab-actions"><button className="lab-primary" disabled={busy || allRows.every(r => r.semantic)} onClick={() => start('sample')}><Play size={16}/>{tr('Analyse with model', 'Analisar com modelo')}</button><button disabled={!busy} onClick={cancel}><Square size={15}/>{tr('Cancel', 'Cancelar')}</button><button disabled={busy || !Object.keys(state.results).length && !Object.keys(state.overrides).length} onClick={() => { setState(emptyState()); setRun({ phase: 'idle', done: 0, total: 0 }) }}><RotateCcw size={15}/>{tr('Reset session', 'Limpar sessão')}</button></div>
       <p>{tr('Inference runs inside a browser worker using MiniLM q8 / WASM. Clicking analyse downloads the model; no narrative text is sent to a remote service. No backend or paid API is required.', 'A inferência roda em um worker do navegador com MiniLM q8 / WASM. O clique em analisar baixa o modelo; nenhum relato é enviado a serviço remoto. Não exige backend nem API paga.')}</p>
       <div role={run.phase === 'error' ? 'alert' : 'status'} aria-live="polite"><b>{status}</b>{busy && <span> {run.done} / {run.total}</span>}{busy && run.file && <small> · {run.file}{typeof run.percent === 'number' ? ` · ${Math.round(run.percent)}%` : ''}</small>}</div>

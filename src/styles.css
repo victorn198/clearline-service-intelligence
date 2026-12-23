@@ -117,3 +117,8 @@ main{margin-left:344px;padding:26px 28px 56px}.workspace-bar{height:48px;margin-
 .group-evidence button,.query-error button{background:#202c42;border:1px solid #466288;border-radius:5px;padding:6px 10px;min-height:44px;color:#d8e8ff;cursor:pointer;text-align:left;max-width:100%;overflow-wrap:anywhere}
 .drillbar>span{scroll-margin-top:90px}.drillbar>span:focus-visible,.group-evidence :focus-visible,.query-error button:focus-visible{outline:3px solid #84abff;outline-offset:2px}
 .export-view:disabled{opacity:.5;cursor:default}
+
+.calc-notes{max-width:100%;margin:.9rem 0;padding:.75rem 1.1rem;border:1px solid var(--line,#aab6c5);border-radius:.65rem;line-height:1.55;overflow-wrap:anywhere}
+.calc-notes summary{font-weight:700;cursor:pointer;min-height:2.75rem;align-content:center}
+.calc-notes summary:focus-visible,.calc-notes a:focus-visible{outline:3px solid #4b8ad8;outline-offset:3px}
+.calc-notes h3{margin:1.1rem 0 .25rem}.calc-notes p{max-width:80ch;margin:.5rem 0}.calc-notes a{text-decoration:underline;color:inherit}

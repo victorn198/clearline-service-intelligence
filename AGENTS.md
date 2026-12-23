@@ -10,3 +10,7 @@
 | Running the demo | [README](README.md) · [Português](README.pt-BR.md) |
 
 Commands run from the repository root. Choose the contract first. Keep complaint volume distinct from customer incidence and operational indicators distinct from a quality ranking.
+
+| Numerical rule | Blocking evidence |
+|---|---|
+| Monetary is an exact outcome, late is a flag, denominators reflect actual populations. | [Versioned contract](audit/stakeholder_rules.v1.json), [independent executable gate](audit/verify_rules.py) and [local runbook](.agents/skills/verify-complaint-metrics/SKILL.md). |
