@@ -32,3 +32,6 @@ O resumo publicado por empresa e produto retém grupos com ao menos 25 reclamaç
 Python e DuckDB produzem os dados da versão. Um processo em segundo plano do painel React carrega o SQLite/WASM do próprio site e uma cópia compactada, somente para leitura, derivada dos dados operacionais. Ele confere os bytes com o índice da versão antes de abrir a cópia. O índice operacional não leva textos nem identificadores individuais de reclamação.
 
 **Verificar arquivo do mart** faz outra checagem: baixa o mart selecionado, compara o SHA-256 com o índice e exibe a quantidade de linhas registrada para o arquivo. O botão **não** faz uma nova contagem de linhas do Parquet no navegador. Para conferir por um caminho independente, execute o [SQL em DuckDB](DEMO_GUIDE.md#check-the-math) ou veja a [arquitetura e as medições da versão](ARCHITECTURE.md).
+
+### Conferir os cálculos
+Nas páginas operacionais, abra o painel de cálculos para ver o recorte atual, as bases, exclusões e exemplos fixos reconciliados com o extrato publicado. No Laboratório Semântico, o painel separado explica similaridade, abstenção e prioridade da correção humana.

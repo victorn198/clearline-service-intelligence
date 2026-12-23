@@ -7,3 +7,5 @@
 **Outputs.** Updated query, component, locale and applicable tests. No raw record or pasted narrative is a browser projection output. For changes to the data contract, regenerate via `python tools/build_operational_index.py --write` **after** validating the two source marts; check with `--check` before building. For change in visible workflow, update the [dashboard guide](../docs/DASHBOARD_GUIDE.md).
 
 **Checks.** `npm test`, `node --test tests/*.mjs`, `npm run build`, then `npm run test:e2e`. Browser tests use the built app locally. The [integrity verifier](MartVerifier.tsx) checks downloaded bytes against the release receipt and displays its row count; it doesn't independently count the Parquet in-browser.
+
+Definitions visible beside the KPIs: [CalculationNotes.tsx](CalculationNotes.tsx). Fixed-example reconciliation: [real mart tests](../tests/test_stakeholder_examples.py); EN/PT [browser journey](../tests/e2e/stakeholder.spec.ts).

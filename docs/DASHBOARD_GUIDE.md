@@ -32,3 +32,6 @@ The separately published company–product summary retains only groups with at l
 Python and DuckDB produce the release evidence. A React worker loads the same-origin SQLite/WASM runtime and a compressed, read-only operational database derived from it; it checks the database bytes against the release index before opening them. The operational index carries no individual complaint text or complaint identifiers.
 
 **Verify mart file** checks a different thing: it downloads the selected source mart, checks its SHA-256 against the index, and displays the row count recorded for that file in the index. It does **not** run a fresh row count on the downloaded Parquet in the browser. Compare independently with the [DuckDB worked example](DEMO_GUIDE.md#check-the-math) or inspect the [release architecture and measurements](ARCHITECTURE.md).
+
+### Check these calculations
+Open the calculation notes on each operational view for its live scope, denominators, exclusions and fixed examples reconciled against the shipped complaint mart. The separate Semantic Laboratory disclosure explains model similarity, abstention and human corrections.
