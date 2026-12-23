@@ -8,3 +8,5 @@
 - **Change delivery or performance:** the [architecture decision](docs/ARCHITECTURE.md) explains the boundary and timings. [Build staging](scripts/site-assets.mjs) writes only reviewed products. [CI](.github/workflows/verify.yml) verifies the data, interface and safe distribution with no production credentials.
 
 The [data model](docs/DATA_MODEL.md) owns grain, the [metric catalog](docs/METRIC_CATALOG.md) owns denominators, and the [product walkthrough](docs/DEMO_GUIDE.md) shows the actual prioritization question. For local setup, start at [README](README.md).
+
+**Independent numerical gate:** `python audit/verify_rules.py --prove-mutants` reconstructs expected results independently of production queries. [Scope, lineage and reproducible source hashes](audit/stakeholder_rules.v1.json). The same gate runs in CI.

@@ -1,0 +1,36 @@
+{
+  "version": "2026-12-23.1",
+  "authority": "CFPB Consumer Response Annual Report 2025, printed p. 13: separate monetary/non-monetary relief categories",
+  "source_url": "https://files.consumerfinance.gov/f/documents/cfpb_2025-cr-annual-report_2026-03.pdf#page=13",
+  "observational_scope": "Reviewed seven-day historical project snapshot, not the full annual report population; the upstream CSV of the 74,076 cases is NOT reverified in CI.",
+  "hashes": {
+    "mart_complaints.parquet": "eac0be954dc897d36b5691d8247100443e296977e5166c91ca61ed66c8500b27",
+    "mart_response_performance.parquet": "4df5900172bf122406fc6a61805bfa513577559f393897d4481bf9ada4f04f8b",
+    "complaints-browser.bin": "2a4630bcfd17da201c30c3261801ccaa93b25895e6ff901e6fa1f4df7a20c8eb"
+  },
+  "monetary": {
+    "id": "C-RELIEF",
+    "field": "company_response",
+    "match_after_trim_and_casefold": "closed with monetary relief",
+    "denominator": "ALL scoped complaint records, not known outcome labels"
+  },
+  "timeliness": {
+    "id": "C-TIME",
+    "field": "timely",
+    "numerator": "explicit Yes",
+    "denominator": "known Yes + No",
+    "late": "explicit No, not a response label",
+    "undefined": "no known flags"
+  },
+  "group": {
+    "id": "C-COVER",
+    "grain": [
+      "company",
+      "product"
+    ],
+    "include": "at least threshold complaints after filtering",
+    "coverage_denominator": "all scoped complaints, not count of distinct pairs"
+  },
+  "lineage": "versioned synthetic CFPB-shaped CSV (no actual stories) → native build → Parquets → compressed SQLite projection → actual TypeScript UI; snapshot Parquet label/flag/date columns feed the independent reference. No source IDs or narrative text are logged.",
+  "synthetic_csv_sha256": "2637fd448f886406b4cf13d1202ff41a9f14e08a9df81e772e01b0aa0ef7fc8b"
+}
